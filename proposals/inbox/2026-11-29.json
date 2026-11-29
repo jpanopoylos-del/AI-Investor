@@ -1,0 +1,34 @@
+{
+  "created_at": "2026-11-29T21:53:35Z",
+  "market_view": "Regime NORMAL again: breadth 51.7% above SMA200 (37.9% above SMA50), VWCE.DE +2.5% and SXR8.DE +4.0% above SMA200; EQQQ.DE -1.1% below trend is a tech signal only. The week ahead is hawkish: markets price a near-certain 25bp Fed hike in mid-December (core PCE 3.3%) and an ECB hike; Eurozone flash HICP Tue 1 Dec and US payrolls Fri 4 Dec. With ~79% cash (engine cash parking in VWCE starts 30 Nov) I add two US quality leaders outside our current sectors - payments (MA) and pharma (LLY) - and keep all seven holdings: no news found that breaks a thesis. IPO radar: no USD/EUR IPO >=1bn found for the next 4 weeks; ANT (Anthropic) reaches 10 sessions on 3 Dec, has a first lockup release of up to ~303m shares on 15 Dec, and its user-requested task runs 4 Dec - the analyst is not neutral on Anthropic, which makes Claude.",
+  "proposals": [
+    {
+      "action": "BUY",
+      "symbol": "MA",
+      "size_pct": 0.15,
+      "stop_loss_pct": 0.07,
+      "take_profit_pct": 0.15,
+      "confidence": 0.6,
+      "thesis": "Q3 beat on 29 Oct (net revenue +14% to USD 9.8bn, adj. EPS 5.31 vs 5.17) and a political overhang eased when a co-author of the Credit Card Competition Act lost his seat (3 Nov). Screen 11-27: close 666.96, 0.85% off its 52w high, +22% vs SMA200, +8.7% vs SMA50, +37% 120d, RSI 63, volatility 28%. Adds US payments/consumer-spending exposure we don't hold; next results expected late January.",
+      "risks": "CFO flagged that deal signings pulled into Q3 will create a similar offset in Q4; a hawkish Fed hike or weak payrolls (4 Dec) could hit consumer-spending names; renewed swipe-fee legislation; +6.5% in 5 days so a short pullback is possible.",
+      "sources": [
+        "https://www.tikr.com/blog/mastercard-soars-10-in-a-week-to-a-record-its-cfos-warning-a-similar-offset-in-q4",
+        "https://www.fxstreet.com/analysis/eur-usd-weekly-forecast-eurozone-inflation-and-us-jobs-to-set-tone-ahead-of-december-rate-meetings-202611271449"
+      ]
+    },
+    {
+      "action": "BUY",
+      "symbol": "LLY",
+      "size_pct": 0.12,
+      "stop_loss_pct": 0.08,
+      "take_profit_pct": 0.17,
+      "confidence": 0.55,
+      "thesis": "China approved Lilly's oral GLP-1 orforglipron for weight loss (reported 12 Nov), ahead of Novo's oral Wegovy, opening a large new market for the pill. Screen 11-27: close 1392.38, 3.5% off its 52w high, +23.8% vs SMA200, +8.2% vs SMA50, +20% 60d, RSI 56 (not stretched), volatility 31%. Healthcare diversifies a book of insurance, utilities, staples, banks, retail, industrial gases and AI; next results not expected before early February.",
+      "risks": "GLP-1 price cuts and competition (Novo, Pfizer, Innovent); high valuation makes it sensitive to rate-hike repricing; any safety or trial setback.",
+      "sources": [
+        "https://finance.yahoo.com/healthcare/articles/eli-lilly-shares-rise-2-112434925.html"
+      ]
+    }
+  ],
+  "watchlist": ["V", "BRK-B", "ABBV", "COST", "ALV.DE", "OR.PA", "SAN.PA", "DIS", "SPCX", "BSP", "ARXS", "CBRS"]
+}
