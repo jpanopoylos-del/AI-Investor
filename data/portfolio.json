@@ -1,5 +1,5 @@
 {
-  "cash_eur": 11959.981519400852,
+  "cash_eur": 2264.459952024091,
   "start_date": "2026-11-23",
   "last_run_date": "2026-11-27",
   "positions": {
@@ -86,6 +86,42 @@
       "target_price": 110.4869972229004,
       "thesis": "Requested by the user (repeat of the 26 Nov user request, rejected only by the daily buy cap). Anthropic listed on Nasdaq on 19 Nov 2026 at USD 83 and is one of the most actively traded US stocks; it has given back most of its first-day pop. Small, wide-stop position in a leading AI company ahead of possible Nasdaq-100 entry; analyst initiations are expected when the quiet period ends (~29 Dec). Disclosure: Anthropic makes Claude, so the analyst is not neutral.",
       "last_price": 91.87999725341797
+    },
+    "MA": {
+      "symbol": "MA",
+      "currency": "USD",
+      "qty": 3.691741360557303,
+      "entry_price": 667.4349975585938,
+      "entry_date": "2026-11-30",
+      "cost_eur": 2268.851476274222,
+      "stop_price": 620.7145477294921,
+      "target_price": 767.5502471923827,
+      "thesis": "Q3 beat on 29 Oct (net revenue +14% to USD 9.8bn, adj. EPS 5.31 vs 5.17) and a political overhang eased when a co-author of the Credit Card Competition Act lost his seat (3 Nov). Screen 11-27: close 666.96, 0.85% off its 52w high, +22% vs SMA200, +8.7% vs SMA50, +37% 120d, RSI 63, volatility 28%. Adds US payments/consumer-spending exposure we don't hold; next results expected late January.",
+      "last_price": 667.4349975585938
+    },
+    "LLY": {
+      "symbol": "LLY",
+      "currency": "USD",
+      "qty": 1.3985185580840065,
+      "entry_price": 1409.489990234375,
+      "entry_date": "2026-11-30",
+      "cost_eur": 1815.2811810193778,
+      "stop_price": 1296.730791015625,
+      "target_price": 1649.1032885742186,
+      "thesis": "China approved Lilly's oral GLP-1 orforglipron for weight loss (reported 12 Nov), ahead of Novo's oral Wegovy, opening a large new market for the pill. Screen 11-27: close 1392.38, 3.5% off its 52w high, +23.8% vs SMA200, +8.2% vs SMA50, +20% 60d, RSI 56 (not stretched), volatility 31%. Healthcare diversifies a book of insurance, utilities, staples, banks, retail, industrial gases and AI; next results not expected before early February.",
+      "last_price": 1409.489990234375
+    },
+    "VWCE.DE": {
+      "symbol": "VWCE.DE",
+      "currency": "EUR",
+      "qty": 33.42700805824905,
+      "entry_price": 167.83999633789062,
+      "entry_date": "2026-11-30",
+      "cost_eur": 5611.388910083161,
+      "stop_price": 0.0,
+      "target_price": 0.0,
+      "thesis": "Cash parking: spare cash held in the benchmark ETF, managed automatically by the engine.",
+      "last_price": 167.83999633789062
     }
   },
   "benchmark_qty": 91.42690646089875,
