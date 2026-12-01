@@ -5,14 +5,27 @@
     {
       "action": "BUY",
       "symbol": "DIS",
-      "size_pct": 0.12,
+      "size_pct": 0.15,
       "stop_loss_pct": 0.07,
       "take_profit_pct": 0.15,
       "confidence": 0.55,
-      "thesis": "Q4 FY26 beat (reported 17 Nov): adj. EPS USD 1.77 vs ~1.67 est, revenue +16% to USD 25.95bn, streaming op. income USD 824m; FY27 guide of double-digit EPS growth, USD 9bn buybacks, dividend +33%; ten brokers raised targets to USD 130-143, still ~16x forward EPS. Screen 11-27: close 127.24, +14.7% 20d, +21.9% vs SMA200, RSI 71, volatility 29.6%. Adds media/parks exposure; next results in February.",
+      "thesis": "Q4 FY26 beat (reported 17 Nov): adj. EPS USD 1.77 vs ~1.67 est, revenue +16% to USD 25.95bn, streaming op. income USD 824m; FY27 guide of double-digit EPS growth, USD 9bn buybacks, dividend +33%; ten brokers raised targets to USD 130-143, still ~16x forward EPS. Screen 11-27: close 127.24, +14.7% 20d, +21.9% vs SMA200, RSI 71, volatility 29.6%. Beats VWCE on both 20d (+14.7% vs -2.0%) and 60d (+17.8% vs -1.4%). Adds media/parks exposure; next results in February.",
       "risks": "RSI 71 is stretched after a 15% month, so a pullback is likely; a Fed hike/strong-dollar risk-off or weak consumer data would hit parks. Stop -7%.",
-      "sources": ["https://finviz.com/news/424366/disney-stock-hits-new-highs-after-strong-q4-earnings-time-to-buy-dis", "https://www.tikr.com/blog/disney-rises-5-as-10-analysts-raise-targets-on-earnings-beat-and-3-billion-savings-plan", "https://www.swissinfo.ch/eng/stocks-advance-with-nasdaq-futures,-brent-climbs:-markets-wrap/92464882", "https://marketsunrise.com/stock-market-week-ahead/"]
+      "sources": [
+        "https://finviz.com/news/424366/disney-stock-hits-new-highs-after-strong-q4-earnings-time-to-buy-dis",
+        "https://www.tikr.com/blog/disney-rises-5-as-10-analysts-raise-targets-on-earnings-beat-and-3-billion-savings-plan",
+        "https://www.swissinfo.ch/eng/stocks-advance-with-nasdaq-futures,-brent-climbs:-markets-wrap/92464882",
+        "https://marketsunrise.com/stock-market-week-ahead/"
+      ]
     }
   ],
-  "watchlist": ["V", "BRK-B", "ABBV", "COST", "ALV.DE", "OR.PA", "SAN.PA"]
+  "watchlist": [
+    "V",
+    "BRK-B",
+    "ABBV",
+    "COST",
+    "ALV.DE",
+    "OR.PA",
+    "SAN.PA"
+  ]
 }

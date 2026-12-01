@@ -37,8 +37,18 @@ If `summary.json` doesn't exist yet the portfolio hasn't started: you may still 
    - Otherwise normal (up to 3 ideas).
    - While the portfolio is mostly cash, a defensive regime means *smaller and fewer* buys, not *no* buys:
      if one name clearly passes step 4, propose it.
-   - Don't only pick low-volatility defensives: they lag the benchmark in rebounds. Mix in quality cyclicals/growth
-     when their trend is intact, and diversify by sector versus what is held.
+   - **Beat-VWCE pick rules (adopted 1 Dec 2026, user decision).** In the first week 8 of 9 picks lagged VWCE,
+     mostly low-volatility defensives (PG, BELA, MUV2, AI.PA, IBE) that trailed a +5% rebound; only ANT beat it.
+     Since spare cash is already in VWCE, a pick that merely matches the market is wasted. So in a **normal** regime:
+     - **Relative strength:** a BUY's `ret_20d` **and** `ret_60d` in `screen.json` must both be above VWCE.DE's
+       (`screen.json → all`, symbol VWCE.DE). Quote both numbers in the thesis. IPOs without screen data are exempt.
+     - **No low-vol defensive bias:** don't add staples/utilities/insurers/low-volatility (< 20%) names just because
+       they're steady. Prefer quality growth and cyclicals with intact trends and a catalyst; a defensive needs a
+       specific catalyst that can beat VWCE, not only safety.
+     - **Size so picks matter:** `size_pct` 0.15–0.20 for ideas that pass these rules (≤0.10 only for IPOs).
+       If an idea doesn't deserve ≥0.15, leave the money in VWCE and don't propose it.
+     In a **defensive** regime the defensive-regime limits above still apply and low-vol names are fine.
+     Diversify by sector versus what is held.
    - **Cash parking (engine-managed since 30 Nov 2026).** Spare cash sits in VWCE.DE automatically
      (`summary.json → parked_eur`, position marked `cash_parking: true`). It doesn't use a slot, and
      `free_cash_for_new_buys_eur` already includes it: the engine sells as much of it as a new buy needs.
@@ -80,7 +90,8 @@ If `summary.json` doesn't exist yet the portfolio hasn't started: you may still 
 - Don't use hindsight: base everything on information available now.
 - Risk per idea: choose `stop_loss_pct` 0.05–0.12 based on the stock's `volatility`
   (≈ 1.5–2× its typical weekly move). `take_profit_pct` should be ≥ 2× the stop.
-- Size: `size_pct` 0.10–0.20. Smaller when confidence is lower or volatility is higher.
+- Size: `size_pct` 0.15–0.20 in a normal regime (see the beat-VWCE rules in step 1); 0.10–0.15 in a defensive
+  regime or for IPOs (≤0.10). Rather than a small, low-confidence buy, propose nothing: parked cash already earns VWCE.
 - Respect `open_slots` and `free_cash_for_new_buys_eur` in the summary — proposals beyond them get rejected.
 - Be honest in `confidence` (0–1). Most ideas should be 0.5–0.7.
 
