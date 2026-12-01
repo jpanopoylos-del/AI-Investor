@@ -353,3 +353,79 @@ def test_picks_stats_ignore_cash_and_parking(proj):
     assert st["picks"] == 1 and st["invested_eur"] == pytest.approx(pos.cost_eur, abs=0.02)
     val = pos.qty * pos.last_price
     assert st["pnl_eur"] == pytest.approx(val - pos.cost_eur, abs=0.02)
+
+
+class JumpAfter(FakeProvider):
+    """Normal prices, then AMD jumps by `factor` from a given day on (only the High on that day if high_only)."""
+    def __init__(self, day, factor=1.25, high_only=False):
+        super().__init__(); self.day, self.factor, self.high_only = day, factor, high_only
+    def history(self, symbols, start, end):
+        out = super().history(symbols, start, end)
+        if "AMD" in out:
+            df = out["AMD"].copy()
+            if self.high_only:
+                df.loc[df.index == self.day, "High"] *= self.factor
+            else:
+                df.loc[df.index >= self.day, ["Open", "High", "Low", "Close"]] *= self.factor
+            out["AMD"] = df
+        return out
+
+
+def _set_rule(root, key, value):
+    import re
+    p = root / "config" / "rules.yaml"
+    p.write_text(re.sub(rf"(?m)^{key}:.*$", f"{key}: {value}", p.read_text()))
+
+
+def test_trailing_stop_ratchets_up_never_down(proj):
+    prov = JumpAfter(date(2026, 11, 5), factor=1.08)        # +8%: below the +20% target
+    run(proj, "2026-11-02", prov)
+    propose(proj, "2026-11-03", [{"action": "BUY", "symbol": "AMD", "stop_loss_pct": 0.10, "take_profit_pct": 0.40}])
+    e, _ = run(proj, "2026-11-03", prov)
+    p = e.state.positions["AMD"]
+    assert p.trail_pct == pytest.approx(0.10)
+    stops = [p.stop_price]
+    for d in ("2026-11-04", "2026-11-05", "2026-11-06", "2026-11-09"):
+        e, _ = run(proj, d, prov)
+        p = e.state.positions["AMD"]
+        close = float(e.bars["AMD"].loc[date.fromisoformat(d)]["Close"])
+        assert p.stop_price >= close * 0.9 - 1e-6
+        stops.append(p.stop_price)
+    assert stops == sorted(stops)                     # never lowered
+    assert stops[-1] > stops[0]                       # the jump raised it
+
+
+def test_winner_is_kept_at_target_with_locked_stop(proj):
+    prov = JumpAfter(date(2026, 11, 5), factor=1.30)  # gaps above the +20% target
+    run(proj, "2026-11-02", prov)
+    propose(proj, "2026-11-03", [{"action": "BUY", "symbol": "AMD", "stop_loss_pct": 0.08, "take_profit_pct": 0.20}])
+    e, _ = run(proj, "2026-11-03", prov)
+    entry, old_target = e.state.positions["AMD"].entry_price, e.state.positions["AMD"].target_price
+    run(proj, "2026-11-04", prov)
+    e, _ = run(proj, "2026-11-05", prov)
+    p = e.state.positions["AMD"]                      # still held
+    assert p.target_price > old_target
+    assert p.trail_pct == pytest.approx(0.04)
+    assert p.stop_price > entry                       # profit locked in
+    assert "take-profit" not in (proj / "data" / "trades.csv").read_text()
+
+
+def test_take_profit_sells_when_let_winners_run_is_off(proj):
+    _set_rule(proj, "let_winners_run", "false")
+    prov = JumpAfter(date(2026, 11, 5), factor=1.30)
+    run(proj, "2026-11-02", prov)
+    propose(proj, "2026-11-03", [{"action": "BUY", "symbol": "AMD", "stop_loss_pct": 0.08, "take_profit_pct": 0.20}])
+    run(proj, "2026-11-03", prov)
+    run(proj, "2026-11-04", prov)
+    e, _ = run(proj, "2026-11-05", prov)
+    assert "AMD" not in e.state.positions
+    assert "take-profit (gapped up at open)" in (proj / "data" / "trades.csv").read_text()
+
+
+def test_old_positions_get_trail_from_entry_and_stop(tmp_path):
+    from engine.core import State
+    d = {"cash_eur": 0, "positions": {"X": {"symbol": "X", "currency": "EUR", "qty": 1, "entry_price": 100,
+         "entry_date": "2026-11-02", "cost_eur": 100, "stop_price": 93, "target_price": 115}}}
+    (tmp_path / "p.json").write_text(json.dumps(d))
+    st = State.load(tmp_path / "p.json", 0)
+    assert st.positions["X"].trail_pct == pytest.approx(0.07)

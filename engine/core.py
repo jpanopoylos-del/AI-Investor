@@ -71,6 +71,7 @@ class Position:
     target_price: float
     thesis: str = ""
     last_price: float = 0.0     # last close, local currency
+    trail_pct: float = 0.0      # trailing-stop distance (0 = derive from entry/stop on load)
 
 
 @dataclass
@@ -91,6 +92,9 @@ class State:
             return cls(cash_eur=starting_cash, peak_equity=starting_cash)
         d = json.loads(path.read_text())
         d["positions"] = {k: Position(**v) for k, v in d.get("positions", {}).items()}
+        for p in d["positions"].values():          # positions opened before trailing stops existed
+            if not p.trail_pct and p.entry_price > 0 and 0 < p.stop_price < p.entry_price:
+                p.trail_pct = round(1 - p.stop_price / p.entry_price, 4)
         return cls(**d)
 
     def save(self, path: Path) -> None:
@@ -320,7 +324,7 @@ class Engine:
             symbol=symbol, currency=ccy, qty=qty, entry_price=px,
             entry_date=self.today.isoformat(), cost_eur=invest_eur + fee,
             stop_price=px * (1 - stop_pct), target_price=px * (1 + tp_pct),
-            thesis=thesis[:500], last_price=px)
+            thesis=thesis[:500], last_price=px, trail_pct=stop_pct)
         self.log_trade(symbol, "BUY", qty, px, ccy, invest_eur, fee, "AI proposal")
         self.buys_today += 1
 
@@ -471,11 +475,38 @@ class Engine:
             b = self.bar(s)
             if b is None:
                 continue
-            o = float(b["Open"])
-            if o <= p.stop_price:
-                self.sell(s, o, "stop-loss (gapped down at open)")
-            elif o >= p.target_price:
+            self.gap_exit_one(s, p, float(b["Open"]))
+
+    def gap_exit_one(self, s: str, p: Position, o: float):
+        if o <= p.stop_price:
+            self.sell(s, o, "trailing stop (gapped down at open)" if p.stop_price >= p.entry_price
+                      else "stop-loss (gapped down at open)")
+        elif o >= p.target_price:
+            if not self.let_run(p, o):
                 self.sell(s, o, "take-profit (gapped up at open)")
+
+    def let_run(self, p: Position, level: float) -> bool:
+        """Target reached at `level`. With let_winners_run the position is kept:
+        the trail tightens to half (≥ min stop), the stop is locked at level×(1−trail),
+        and a new target is set 2×(old trail) above `level`. Returns True if kept."""
+        if not self.rules.get("let_winners_run"):
+            return False
+        trail = p.trail_pct or (1 - p.stop_price / p.entry_price)
+        p.target_price = level * (1 + 2 * trail)
+        p.trail_pct = max(trail / 2, self.rules.get("min_stop_loss_pct", 0.03))
+        p.stop_price = max(p.stop_price, level * (1 - p.trail_pct))
+        return True
+
+    def ratchet_stops(self):
+        """Trailing stop: after the close, raise each stop to close×(1−trail); never lower it."""
+        if not self.rules.get("trailing_stop"):
+            return
+        for s, p in self.state.positions.items():
+            if self.is_park(s) or p.entry_date > self.today.isoformat() or not p.trail_pct:
+                continue
+            b = self.bar(s)
+            if b is not None:
+                p.stop_price = max(p.stop_price, float(b["Close"]) * (1 - p.trail_pct))
 
     def intraday_exits(self):
         for s, p in list(self.state.positions.items()):
@@ -488,12 +519,17 @@ class Engine:
                 continue
             # If both levels were touched we can't know which came first → assume the worse one.
             if float(b["Low"]) <= p.stop_price:
-                self.sell(s, p.stop_price, "stop-loss")
+                self.sell(s, p.stop_price, "trailing stop" if p.stop_price >= p.entry_price else "stop-loss")
             elif float(b["High"]) >= p.target_price:
-                self.sell(s, p.target_price, "take-profit")
+                if not self.let_run(p, p.target_price):
+                    self.sell(s, p.target_price, "take-profit")
+                elif float(b["Low"]) <= p.stop_price:
+                    # order unknown after the target touch → assume the worse case: the new stop was hit
+                    self.sell(s, p.stop_price, "trailing stop (after reaching target)")
             else:
                 held = (self.today - date.fromisoformat(p.entry_date)).days
-                if held >= self.rules["max_holding_days"]:
+                winner = self.rules.get("let_winners_run") and p.stop_price >= p.entry_price
+                if held >= self.rules["max_holding_days"] and not winner:
                     self.sell(s, float(b["Close"]), f"time exit ({held} days)")
 
     # ---- discovery -----------------------------------------------------
@@ -564,6 +600,7 @@ class Engine:
         self.process_proposals(props)
         self.sweep_to_park()                   # at the open, like the fills above
         self.intraday_exits()
+        self.ratchet_stops()
 
         # ---- close: value everything ----
         for p in st.positions.values():
@@ -663,11 +700,7 @@ class Engine:
             b = self.bar(s)
             if b is None:
                 continue
-            o = float(b["Open"])
-            if o <= p.stop_price:
-                self.sell(s, o, "stop-loss (gapped down at open)")
-            elif o >= p.target_price:
-                self.sell(s, o, "take-profit (gapped up at open)")
+            self.gap_exit_one(s, p, float(b["Open"]))
         self.process_proposals(props)
         if self.park and market_open_passed(currency_of(self.park) or "EUR", now):
             self.sweep_to_park()

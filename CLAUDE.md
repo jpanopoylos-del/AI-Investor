@@ -58,9 +58,18 @@ If `summary.json` doesn't exist yet the portfolio hasn't started: you may still 
      still valid, repeat it in today's file (proposals expire after 3 days; the engine ignores a buy for a name
      already held).
    Then one quick web search for today's macro news (central banks, major data releases, geopolitics).
-2. **Review every open position.** Web-search recent news for each. Propose a `SELL` only with a concrete reason
-   (thesis broken, earnings miss, guidance cut, better use of capital). Stops/targets already run automatically —
-   don't sell just because of normal noise.
+2. **Review every open position — selling is half the job (adopted 1 Dec 2026, user decision).**
+   Web-search recent news for each. The engine handles the mechanical exits: a **trailing stop** that rises with
+   each close (never falls), and at the target winners are **kept** (the trail halves, the stop locks in profit, and a
+   new target is set). So don't sell winners just because they're up. Instead, actively cut and rotate:
+   - **Thesis broken** (earnings miss, guidance cut, bad news) → `SELL`.
+   - **Laggard vs VWCE:** held ≥10 trading days **and** both its `ret_20d` < VWCE.DE's `ret_20d` in `screen.json`
+     **and** its P&L since entry trails VWCE over the same days by ≥4 points → `SELL`, unless a dated catalyst is due within ~2 weeks.
+     Selling costs only ~€1–3 because the proceeds go straight into VWCE parking, so a dead-money pick is pure drag.
+   - **Rotation when slots are full:** if a candidate passes step 4 and the beat-VWCE rules but `open_slots` is 0, `SELL` the
+     weakest holding (lowest relative strength, or a position worth < €300 that can't move the portfolio) in the same file.
+     The engine processes SELLs before BUYs, so the slot is free for the buy.
+   - Don't sell on normal noise inside the stop. Every SELL thesis names which rule above applies and the numbers.
 3. **Find candidates.** Start from `top_momentum`, `oversold_in_uptrend`, `unusual_volume`. Shortlist ≤6.
    You may add a name outside the universe if news justifies it, but it must be a liquid USD (US) or EUR
    (Xetra .DE, Paris .PA, Amsterdam .AS, Milan .MI, Madrid .MC, Brussels .BR, Helsinki .HE, Athens .AT) ticker.
@@ -89,7 +98,8 @@ If `summary.json` doesn't exist yet the portfolio hasn't started: you may still 
 - Use numbers from `screen.json` for prices/trends; web search for *news*, not for prices.
 - Don't use hindsight: base everything on information available now.
 - Risk per idea: choose `stop_loss_pct` 0.05–0.12 based on the stock's `volatility`
-  (≈ 1.5–2× its typical weekly move). `take_profit_pct` should be ≥ 2× the stop.
+  (≈ 1.5–2× its typical weekly move). It is also the trailing distance. `take_profit_pct` should be ≥ 2× the stop;
+  it's the first checkpoint where the trail tightens, not an exit.
 - Size: `size_pct` 0.15–0.20 in a normal regime (see the beat-VWCE rules in step 1); 0.10–0.15 in a defensive
   regime or for IPOs (≤0.10). Rather than a small, low-confidence buy, propose nothing: parked cash already earns VWCE.
 - Respect `open_slots` and `free_cash_for_new_buys_eur` in the summary — proposals beyond them get rejected.

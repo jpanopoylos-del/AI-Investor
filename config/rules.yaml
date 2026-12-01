@@ -19,7 +19,10 @@ default_stop_loss_pct: 0.08
 min_stop_loss_pct: 0.03
 max_stop_loss_pct: 0.15
 default_take_profit_pct: 0.20
-max_holding_days: 60          # force-close stale ideas
+max_holding_days: 60          # force-close stale ideas (not winners whose stop is locked above entry)
+# Let winners run (added 1 Dec 2026, user decision: optimise to beat the benchmark)
+trailing_stop: true           # after each close the stop rises to close × (1 − trail); it never falls
+let_winners_run: true         # at the target: no sale — trail halves, stop locks in, new target set higher
 
 # Circuit breaker: if the portfolio falls this far below its peak,
 # no new buys until it recovers above half that drawdown.
