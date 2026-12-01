@@ -1,7 +1,7 @@
 {
-  "cash_eur": 2264.459952024091,
+  "cash_eur": 2130.9683066375997,
   "start_date": "2026-11-23",
-  "last_run_date": "2026-11-30",
+  "last_run_date": "2026-12-01",
   "positions": {
     "MUV2.DE": {
       "symbol": "MUV2.DE",
@@ -10,10 +10,11 @@
       "entry_price": 578.0,
       "entry_date": "2026-11-23",
       "cost_eur": 101.0,
-      "stop_price": 537.54,
+      "stop_price": 548.5139886474609,
       "target_price": 664.6999999999999,
       "thesis": "Munich Re raised its 2026 profit target to EUR 6.6bn with Q3 results (9M net result EUR 5.7bn); the screen shows a rare leader in a weak tape: +4.2% 20d vs median -5.4%, 11.7% above SMA200, 2.5% off its 52w high, RSI 58.5, low 25.6% volatility. Rate-sensitive, non-tech earnings and EUR exposure suit a defensive regime; next results are not due until late February.",
-      "last_price": 587.4000244140625
+      "last_price": 589.7999877929688,
+      "trail_pct": 0.07
     },
     "IBE.MC": {
       "symbol": "IBE.MC",
@@ -22,10 +23,11 @@
       "entry_price": 22.790000915527344,
       "entry_date": "2026-11-25",
       "cost_eur": 131.13989619377162,
-      "stop_price": 21.650500869750974,
+      "stop_price": 22.286999130249022,
       "target_price": 25.296901016235353,
       "thesis": "Iberdrola grew 9M-2026 net profit ~10% to EUR 5.8bn on record investment and raised its 2026 outlook (targets a record year); screen shows a steady leader: +3.9% 20d, +13.7% 60d, 11.2% above SMA200, 3.7% off its 52w high, RSI 58, very low 16.4% volatility. Adds utilities/Spain exposure; FY results not due until late February.",
-      "last_price": 23.420000076293945
+      "last_price": 23.459999084472656,
+      "trail_pct": 0.05
     },
     "PG": {
       "symbol": "PG",
@@ -37,7 +39,8 @@
       "stop_price": 164.59699478149415,
       "target_price": 194.05119384765626,
       "thesis": "P&G's Nov 19 Investor Day laid out a ~USD 10bn productivity/savings plan; Citi raised its target to USD 190 and TD Cowen set USD 180 (vs 169.60 close). Screen: +6.1% 20d, +18% 60d, 12.8% above SMA200, 2% off its 52w high, RSI 61, low 19.1% volatility. Defensive US staple diversifies away from EU financials; next earnings late January.",
-      "last_price": 172.9600067138672
+      "last_price": 172.02000427246094,
+      "trail_pct": 0.05
     },
     "BOCHGR.AT": {
       "symbol": "BOCHGR.AT",
@@ -46,10 +49,11 @@
       "entry_price": 10.399999618530273,
       "entry_date": "2026-11-26",
       "cost_eur": 600.4042640105735,
-      "stop_price": 9.671999645233154,
+      "stop_price": 9.70919960975647,
       "target_price": 11.959999561309813,
       "thesis": "Bank of Cyprus reported 9M-2026 profit of EUR 383m (+9%), RoTE 18.9%, and raised 2026 RoTE guidance to high-teens with a 70% payout plus up to 20% top-up. Screen 11-24: close 10.69, 2.7% off 52w high, +8.0% vs SMA200, above SMA50, RSI 51, volatility 26%, ADV EUR 6.2m. Adds Greek/Cypriot financials; next results with FY in February.",
-      "last_price": 10.789999961853027
+      "last_price": 10.4399995803833,
+      "trail_pct": 0.07
     },
     "BELA.AT": {
       "symbol": "BELA.AT",
@@ -58,10 +62,11 @@
       "entry_price": 26.399999618530273,
       "entry_date": "2026-11-26",
       "cost_eur": 600.4042640105735,
-      "stop_price": 25.07999963760376,
+      "stop_price": 26.163000869750974,
       "target_price": 29.303999576568607,
       "thesis": "Jumbo's Jan-Oct 2026 group sales rose 6.7% with October +13% (best month of the year, Greece +9% YTD); the EUR 1.00 special dividend already went ex on 16 Nov, so no distribution drop ahead. Screen 11-24: close 26.84, +9.6% vs SMA200, above SMA50, RSI 46, 6% off 52w high, very low 17% volatility, ADV EUR 8.6m. Defensive consumer name that diversifies away from banks.",
-      "last_price": 26.899999618530273
+      "last_price": 27.540000915527344,
+      "trail_pct": 0.05
     },
     "AI.PA": {
       "symbol": "AI.PA",
@@ -70,22 +75,11 @@
       "entry_price": 189.1999969482422,
       "entry_date": "2026-11-27",
       "cost_eur": 501.6546607180659,
-      "stop_price": 179.73999710083007,
+      "stop_price": 182.41900405883788,
       "target_price": 210.01199661254884,
       "thesis": "Air Liquide is one of the few leaders in a weak tape: screen close 188.46, +8.2% 20d, +11.6% vs SMA200, 2.5% off its 52w high, RSI 62, lowest volatility in the shortlist (15.8%). Q3 showed +3% comparable growth and management is confident of +100bp margin in 2026; Kepler raised its target to EUR 223 (buy) on 19 Nov. Adds French industrial gases - non-tech, non-bank diversification; FY results not until around late February.",
-      "last_price": 192.0800018310547
-    },
-    "ANT": {
-      "symbol": "ANT",
-      "currency": "USD",
-      "qty": 6.446430419968103,
-      "entry_price": 84.98999786376953,
-      "entry_date": "2026-11-27",
-      "cost_eur": 502.9062607180659,
-      "stop_price": 74.79119812011719,
-      "target_price": 110.4869972229004,
-      "thesis": "Requested by the user (repeat of the 26 Nov user request, rejected only by the daily buy cap). Anthropic listed on Nasdaq on 19 Nov 2026 at USD 83 and is one of the most actively traded US stocks; it has given back most of its first-day pop. Small, wide-stop position in a leading AI company ahead of possible Nasdaq-100 entry; analyst initiations are expected when the quiet period ends (~29 Dec). Disclosure: Anthropic makes Claude, so the analyst is not neutral.",
-      "last_price": 106.44999694824219
+      "last_price": 192.02000427246094,
+      "trail_pct": 0.05
     },
     "MA": {
       "symbol": "MA",
@@ -97,7 +91,8 @@
       "stop_price": 620.7145477294921,
       "target_price": 767.5502471923827,
       "thesis": "Q3 beat on 29 Oct (net revenue +14% to USD 9.8bn, adj. EPS 5.31 vs 5.17) and a political overhang eased when a co-author of the Credit Card Competition Act lost his seat (3 Nov). Screen 11-27: close 666.96, 0.85% off its 52w high, +22% vs SMA200, +8.7% vs SMA50, +37% 120d, RSI 63, volatility 28%. Adds US payments/consumer-spending exposure we don't hold; next results expected late January.",
-      "last_price": 663.77001953125
+      "last_price": 661.4199829101562,
+      "trail_pct": 0.07
     },
     "LLY": {
       "symbol": "LLY",
@@ -109,24 +104,39 @@
       "stop_price": 1296.730791015625,
       "target_price": 1649.1032885742186,
       "thesis": "China approved Lilly's oral GLP-1 orforglipron for weight loss (reported 12 Nov), ahead of Novo's oral Wegovy, opening a large new market for the pill. Screen 11-27: close 1392.38, 3.5% off its 52w high, +23.8% vs SMA200, +8.2% vs SMA50, +20% 60d, RSI 56 (not stretched), volatility 31%. Healthcare diversifies a book of insurance, utilities, staples, banks, retail, industrial gases and AI; next results not expected before early February.",
-      "last_price": 1394.3199462890625
+      "last_price": 1376.93994140625,
+      "trail_pct": 0.08
     },
     "VWCE.DE": {
       "symbol": "VWCE.DE",
       "currency": "EUR",
-      "qty": 33.42700805824905,
+      "qty": 24.299640801627664,
       "entry_price": 167.83999633789062,
       "entry_date": "2026-11-30",
-      "cost_eur": 5611.388910083161,
+      "cost_eur": 4079.178569486371,
       "stop_price": 0.0,
       "target_price": 0.0,
       "thesis": "Cash parking: spare cash held in the benchmark ETF, managed automatically by the engine.",
-      "last_price": 167.6999969482422
+      "last_price": 169.66000366210938,
+      "trail_pct": 0.0
+    },
+    "DIS": {
+      "symbol": "DIS",
+      "currency": "USD",
+      "qty": 19.30512590984736,
+      "entry_price": 128.02999877929688,
+      "entry_date": "2026-12-01",
+      "cost_eur": 2282.323621695919,
+      "stop_price": 121.81139602661132,
+      "target_price": 147.2344985961914,
+      "thesis": "Q4 FY26 beat (reported 17 Nov): adj. EPS USD 1.77 vs ~1.67 est, revenue +16% to USD 25.95bn, streaming op. income USD 824m; FY27 guide of double-digit EPS growth, USD 9bn buybacks, dividend +33%; ten brokers raised targets to USD 130-143, still ~16x forward EPS. Screen 11-27: close 127.24, +14.7% 20d, +21.9% vs SMA200, RSI 71, volatility 29.6%. Beats VWCE on both 20d (+14.7% vs -2.0%) and 60d (+17.8% vs -1.4%). Adds media/parks exposure; next results in February.",
+      "last_price": 130.97999572753906,
+      "trail_pct": 0.07
     }
   },
   "benchmark_qty": 91.42690646089875,
-  "benchmark_last": 167.6999969482422,
-  "peak_equity": 15100.614519968378,
+  "benchmark_last": 169.66000366210938,
+  "peak_equity": 15176.351282221667,
   "halted": false,
-  "last_fx": 1.0933263301849365
+  "last_fx": 1.086130142211914
 }
