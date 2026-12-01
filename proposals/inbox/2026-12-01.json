@@ -1,0 +1,18 @@
+{
+  "created_at": "2026-12-01T05:10:19Z",
+  "market_view": "Regime NORMAL: breadth 51.7% above SMA200, VWCE.DE +2.5% and SXR8.DE +4.0% above trend (screen still as of 27 Nov); EQQQ.DE -1.1% is a tech-only signal. Macro is hawkish: markets price at least a 25bp Fed hike on 9 Dec, US 10y near 4.98%, Brent ~USD 92 on Middle East attacks; today brings Eurozone flash HICP and US ISM/JOLTS, Friday US payrolls. MA and LLY filled yesterday, leaving one slot, so one diversifying idea (US media/parks, a sector we don't hold). No holding's thesis is broken. IPO radar: no new eligible USD/EUR IPO >=1bn found for the next 4 weeks; ANT (Anthropic - the analyst is not neutral, Anthropic makes Claude) is held, +24% and ~4.5% below its target.",
+  "proposals": [
+    {
+      "action": "BUY",
+      "symbol": "DIS",
+      "size_pct": 0.12,
+      "stop_loss_pct": 0.07,
+      "take_profit_pct": 0.15,
+      "confidence": 0.55,
+      "thesis": "Q4 FY26 beat (reported 17 Nov): adj. EPS USD 1.77 vs ~1.67 est, revenue +16% to USD 25.95bn, streaming op. income USD 824m; FY27 guide of double-digit EPS growth, USD 9bn buybacks, dividend +33%; ten brokers raised targets to USD 130-143, still ~16x forward EPS. Screen 11-27: close 127.24, +14.7% 20d, +21.9% vs SMA200, RSI 71, volatility 29.6%. Adds media/parks exposure; next results in February.",
+      "risks": "RSI 71 is stretched after a 15% month, so a pullback is likely; a Fed hike/strong-dollar risk-off or weak consumer data would hit parks. Stop -7%.",
+      "sources": ["https://finviz.com/news/424366/disney-stock-hits-new-highs-after-strong-q4-earnings-time-to-buy-dis", "https://www.tikr.com/blog/disney-rises-5-as-10-analysts-raise-targets-on-earnings-beat-and-3-billion-savings-plan", "https://www.swissinfo.ch/eng/stocks-advance-with-nasdaq-futures,-brent-climbs:-markets-wrap/92464882", "https://marketsunrise.com/stock-market-week-ahead/"]
+    }
+  ],
+  "watchlist": ["V", "BRK-B", "ABBV", "COST", "ALV.DE", "OR.PA", "SAN.PA"]
+}
