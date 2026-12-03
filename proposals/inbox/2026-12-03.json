@@ -1,0 +1,6 @@
+{
+  "created_at": "2026-12-03T05:11:10Z",
+  "market_view": "Normal regime: breadth 55% above SMA200 (54.5% in the previous screen), VWCE.DE +4.9% and SXR8.DE +6.2% vs SMA200. Macro is a headwind, not a regime change: US 10y yield ~5.06%, ADP +76k, and a 25bp Fed hike widely expected on 9 Dec; on 2 Dec money rotated out of tech into utilities/healthcare (Dow up, Nasdaq down). No new buy today: the only open slot is kept for the user's separate ANT buy task on 4 Dec, and the names that pass the beat-VWCE filter either duplicate holdings (V~MA; AMGN/SAN.PA add to LLY healthcare; COST/OR.PA are low-vol staples), are too volatile for a 5-12% stop (PANW 75%, PLTR 76%, TSLA 76%, ANET 98%), overbought (SAN.PA RSI 80 after the USD 41bn Insmed deal) or rate-sensitive into a hike (HD). Open positions: no laggard sells due yet (oldest pick, MUV2.DE, has 8 sessions, rule needs 10); LLY rose ~2-3% on 2 Dec after raising full-year guidance. IPO radar: no sizeable US/EU IPOs found for the coming weeks besides ANT (listed 19 Nov; separate user task; Anthropic makes Claude, so I'm not neutral).",
+  "proposals": [],
+  "watchlist": ["AMGN", "PANW", "V", "HON"]
+}
