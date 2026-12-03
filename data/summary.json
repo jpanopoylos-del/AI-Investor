@@ -1,15 +1,15 @@
 {
   "as_of": "2026-12-02",
   "start_date": "2026-11-23",
-  "equity_eur": 15304.11,
+  "equity_eur": 15317.58,
   "cash_eur": 2130.97,
-  "free_cash_for_new_buys_eur": 4731.98,
+  "free_cash_for_new_buys_eur": 4730.64,
   "parked_eur": 4131.43,
-  "return_pct": 2.03,
+  "return_pct": 2.12,
   "starting_cash_eur": 15000,
   "benchmark": "VWCE.DE",
   "benchmark_return_pct": 3.63,
-  "drawdown_from_peak_pct": 0.0,
+  "drawdown_from_peak_pct": -0.09,
   "buying_halted": false,
   "open_slots": 1,
   "positions": [
@@ -49,7 +49,7 @@
       "entry_price": 173.26,
       "last_close": 174.32,
       "pnl_pct": 0.61,
-      "value_eur": 610.6,
+      "value_eur": 611.77,
       "weight_pct": 4.0,
       "stop_price": 165.604,
       "target_price": 194.0512,
@@ -105,7 +105,7 @@
       "entry_price": 667.435,
       "last_close": 672.19,
       "pnl_pct": 0.71,
-      "value_eur": 2285.36,
+      "value_eur": 2289.73,
       "weight_pct": 14.9,
       "stop_price": 625.1367,
       "target_price": 767.5502,
@@ -119,7 +119,7 @@
       "entry_price": 1409.49,
       "last_close": 1410.55,
       "pnl_pct": 0.08,
-      "value_eur": 1816.72,
+      "value_eur": 1820.19,
       "weight_pct": 11.9,
       "stop_price": 1297.706,
       "target_price": 1649.1033,
@@ -148,7 +148,7 @@
       "entry_price": 128.03,
       "last_close": 131.35,
       "pnl_pct": 2.59,
-      "value_eur": 2335.25,
+      "value_eur": 2339.72,
       "weight_pct": 15.3,
       "stop_price": 122.1555,
       "target_price": 147.2345,
@@ -156,5 +156,6 @@
     }
   ],
   "todays_decisions": [],
-  "discovery_notes": []
+  "discovery_notes": [],
+  "live_update": "2026-12-03 (fills at today's open recorded intraday; closing prices after the nightly run)"
 }
