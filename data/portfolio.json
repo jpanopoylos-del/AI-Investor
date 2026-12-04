@@ -1,7 +1,7 @@
 {
   "cash_eur": 1529.6899351914176,
   "start_date": "2026-11-23",
-  "last_run_date": "2026-12-03",
+  "last_run_date": "2026-12-04",
   "positions": {
     "IBE.MC": {
       "symbol": "IBE.MC",
@@ -10,10 +10,10 @@
       "entry_price": 22.790000915527344,
       "entry_date": "2026-11-25",
       "cost_eur": 131.13989619377162,
-      "stop_price": 22.524499130249023,
+      "stop_price": 22.628999710083008,
       "target_price": 25.296901016235353,
       "thesis": "Iberdrola grew 9M-2026 net profit ~10% to EUR 5.8bn on record investment and raised its 2026 outlook (targets a record year); screen shows a steady leader: +3.9% 20d, +13.7% 60d, 11.2% above SMA200, 3.7% off its 52w high, RSI 58, very low 16.4% volatility. Adds utilities/Spain exposure; FY results not due until late February.",
-      "last_price": 23.709999084472656,
+      "last_price": 23.81999969482422,
       "trail_pct": 0.05
     },
     "PG": {
@@ -23,10 +23,10 @@
       "entry_price": 173.25999450683594,
       "entry_date": "2026-11-25",
       "cost_eur": 602.5091349480967,
-      "stop_price": 166.39249420166016,
+      "stop_price": 167.08600463867188,
       "target_price": 194.05119384765626,
       "thesis": "P&G's Nov 19 Investor Day laid out a ~USD 10bn productivity/savings plan; Citi raised its target to USD 190 and TD Cowen set USD 180 (vs 169.60 close). Screen: +6.1% 20d, +18% 60d, 12.8% above SMA200, 2% off its 52w high, RSI 61, low 19.1% volatility. Defensive US staple diversifies away from EU financials; next earnings late January.",
-      "last_price": 175.14999389648438,
+      "last_price": 175.8800048828125,
       "trail_pct": 0.05
     },
     "BOCHGR.AT": {
@@ -39,7 +39,7 @@
       "stop_price": 9.932400283813475,
       "target_price": 11.959999561309813,
       "thesis": "Bank of Cyprus reported 9M-2026 profit of EUR 383m (+9%), RoTE 18.9%, and raised 2026 RoTE guidance to high-teens with a 70% payout plus up to 20% top-up. Screen 11-24: close 10.69, 2.7% off 52w high, +8.0% vs SMA200, above SMA50, RSI 51, volatility 26%, ADV EUR 6.2m. Adds Greek/Cypriot financials; next results with FY in February.",
-      "last_price": 10.550000190734863,
+      "last_price": 10.4399995803833,
       "trail_pct": 0.07
     },
     "BELA.AT": {
@@ -49,10 +49,10 @@
       "entry_price": 26.399999618530273,
       "entry_date": "2026-11-26",
       "cost_eur": 600.4042640105735,
-      "stop_price": 26.333999347686767,
+      "stop_price": 26.714000797271726,
       "target_price": 29.303999576568607,
       "thesis": "Jumbo's Jan-Oct 2026 group sales rose 6.7% with October +13% (best month of the year, Greece +9% YTD); the EUR 1.00 special dividend already went ex on 16 Nov, so no distribution drop ahead. Screen 11-24: close 26.84, +9.6% vs SMA200, above SMA50, RSI 46, 6% off 52w high, very low 17% volatility, ADV EUR 8.6m. Defensive consumer name that diversifies away from banks.",
-      "last_price": 27.600000381469727,
+      "last_price": 28.1200008392334,
       "trail_pct": 0.05
     },
     "AI.PA": {
@@ -65,7 +65,7 @@
       "stop_price": 184.9270034790039,
       "target_price": 210.01199661254884,
       "thesis": "Air Liquide is one of the few leaders in a weak tape: screen close 188.46, +8.2% 20d, +11.6% vs SMA200, 2.5% off its 52w high, RSI 62, lowest volatility in the shortlist (15.8%). Q3 showed +3% comparable growth and management is confident of +100bp margin in 2026; Kepler raised its target to EUR 223 (buy) on 19 Nov. Adds French industrial gases - non-tech, non-bank diversification; FY results not until around late February.",
-      "last_price": 194.66000366210938,
+      "last_price": 194.25999450683594,
       "trail_pct": 0.05
     },
     "MA": {
@@ -78,7 +78,7 @@
       "stop_price": 625.1367022705077,
       "target_price": 767.5502471923827,
       "thesis": "Q3 beat on 29 Oct (net revenue +14% to USD 9.8bn, adj. EPS 5.31 vs 5.17) and a political overhang eased when a co-author of the Credit Card Competition Act lost his seat (3 Nov). Screen 11-27: close 666.96, 0.85% off its 52w high, +22% vs SMA200, +8.7% vs SMA50, +37% 120d, RSI 63, volatility 28%. Adds US payments/consumer-spending exposure we don't hold; next results expected late January.",
-      "last_price": 666.8300170898438,
+      "last_price": 668.0599975585938,
       "trail_pct": 0.07
     },
     "LLY": {
@@ -88,10 +88,10 @@
       "entry_price": 1409.489990234375,
       "entry_date": "2026-11-30",
       "cost_eur": 1815.2811810193778,
-      "stop_price": 1297.706044921875,
+      "stop_price": 1310.1443505859374,
       "target_price": 1649.1032885742186,
       "thesis": "China approved Lilly's oral GLP-1 orforglipron for weight loss (reported 12 Nov), ahead of Novo's oral Wegovy, opening a large new market for the pill. Screen 11-27: close 1392.38, 3.5% off its 52w high, +23.8% vs SMA200, +8.2% vs SMA50, +20% 60d, RSI 56 (not stretched), volatility 31%. Healthcare diversifies a book of insurance, utilities, staples, banks, retail, industrial gases and AI; next results not expected before early February.",
-      "last_price": 1390.949951171875,
+      "last_price": 1424.0699462890625,
       "trail_pct": 0.08
     },
     "VWCE.DE": {
@@ -104,7 +104,7 @@
       "stop_price": 0.0,
       "target_price": 0.0,
       "thesis": "Cash parking: spare cash held in the benchmark ETF, managed automatically by the engine.",
-      "last_price": 170.77999877929688,
+      "last_price": 168.9600067138672,
       "trail_pct": 0.0
     },
     "DIS": {
@@ -117,7 +117,7 @@
       "stop_price": 122.15550567626953,
       "target_price": 147.2344985961914,
       "thesis": "Q4 FY26 beat (reported 17 Nov): adj. EPS USD 1.77 vs ~1.67 est, revenue +16% to USD 25.95bn, streaming op. income USD 824m; FY27 guide of double-digit EPS growth, USD 9bn buybacks, dividend +33%; ten brokers raised targets to USD 130-143, still ~16x forward EPS. Screen 11-27: close 127.24, +14.7% 20d, +21.9% vs SMA200, RSI 71, volatility 29.6%. Beats VWCE on both 20d (+14.7% vs -2.0%) and 60d (+17.8% vs -1.4%). Adds media/parks exposure; next results in February.",
-      "last_price": 129.9499969482422,
+      "last_price": 130.02999877929688,
       "trail_pct": 0.07
     },
     "LMT": {
@@ -127,16 +127,16 @@
       "entry_price": 625.719970703125,
       "entry_date": "2026-12-04",
       "cost_eur": 2301.271202787126,
-      "stop_price": 575.662373046875,
+      "stop_price": 576.9411865234375,
       "target_price": 738.3495654296875,
       "thesis": "Lockheed struck an 850-jet F-35 deal with the Pentagon on 22 Oct, raised 2026 FCF guidance to ~USD 7.9bn, has a record USD 292bn backlog, and a Lot 20 signing before year-end (not in guidance) would lift 2026 numbers; Morgan Stanley turned bullish with ~40% upside. Screen 12-03: close 618.28, ret_20d +3.91% vs VWCE +2.89%, ret_60d +17.89% vs VWCE +3.34%, +9.2% vs SMA200, +8.6% vs SMA50, RSI 60, 8.6% off its 52w high, volatility 30.5%. Adds US defense, which the book doesn't hold; next results la",
-      "last_price": 625.719970703125,
+      "last_price": 627.1099853515625,
       "trail_pct": 0.08
     }
   },
   "benchmark_qty": 91.42690646089875,
-  "benchmark_last": 170.77999877929688,
+  "benchmark_last": 168.9600067138672,
   "peak_equity": 15304.108257506987,
   "halted": false,
-  "last_fx": 1.0821340084075928
+  "last_fx": 1.0829542875289917
 }
