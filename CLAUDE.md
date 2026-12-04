@@ -42,6 +42,11 @@ If `summary.json` doesn't exist yet the portfolio hasn't started: you may still 
      Since spare cash is already in VWCE, a pick that merely matches the market is wasted. So in a **normal** regime:
      - **Relative strength:** a BUY's `ret_20d` **and** `ret_60d` in `screen.json` must both be above VWCE.DE's
        (`screen.json → all`, symbol VWCE.DE). Quote both numbers in the thesis. IPOs without screen data are exempt.
+     - **6-month momentum (adopted 4 Dec 2026, user decision).** The BUY's `ret_120d` must also be above VWCE.DE's
+       `ret_120d`; quote it in the thesis too. When choosing between candidates that pass, rank by `ret_120d`
+       (medium-term momentum is the best-documented stock-selection effect; 20-day returns often reverse), and use
+       20d/60d only as confirmation. Don't buy when `rsi14` > 75 — wait for a pullback and keep it on the watchlist.
+       Why: in the first 9 sessions the picks cost ~€154 vs VWCE, mostly low-momentum defensives in a rebound.
      - **No low-vol defensive bias:** don't add staples/utilities/insurers/low-volatility (< 20%) names just because
        they're steady. Prefer quality growth and cyclicals with intact trends and a catalyst; a defensive needs a
        specific catalyst that can beat VWCE, not only safety.
