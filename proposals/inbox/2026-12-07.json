@@ -1,0 +1,22 @@
+{
+  "created_at": "2026-12-07T05:09:45Z",
+  "market_view": "Normal regime: breadth 55.2% above SMA200, VWCE.DE +4.3% and SXR8.DE +5.2% vs SMA200 (also normal in the previous screen); EQQQ.DE only +1.2%, a tech wobble, not a regime signal. The week is dominated by the Fed on Wed 9 Dec (a 25bp hike to 4.00-4.25% is expected; core PCE 3.3%) and US CPI on Thu, plus Broadcom earnings - a hawkish dot plot is the main risk. One slot and ~EUR 2.5k free cash allow one 15% buy: Thermo Fisher, the highest 120d-momentum liquid name we don't hold. No open position has a broken thesis and none has been held 10 sessions yet, so no laggard sells. Rejected: PANW/CRWD/PLTR too volatile (66-79%), SAN.PA overbought (RSI 75.9), OR.PA/COST low-vol staples, OPTIMA.AT/ELPE.AT/AIA.AT at or below the EUR 5m liquidity floor, V duplicates MA, AMGN would be a second pharma next to LLY. IPO radar: no US IPOs scheduled this week (Core Specialty and American Barrick Gold could launch; Wella, SB Energy, Aggreko may list late in the year); nothing eligible now. ANT (Anthropic - I'm not neutral, Anthropic makes Claude) was stopped out on 1 Dec with a +EUR 111 gain and the 4 Dec user buy task left no proposal; it stays on the watchlist.",
+  "proposals": [
+    {
+      "action": "BUY",
+      "symbol": "TMO",
+      "size_pct": 0.15,
+      "stop_loss_pct": 0.08,
+      "take_profit_pct": 0.18,
+      "confidence": 0.6,
+      "thesis": "Q3 beat on 21 Oct (revenue +9% to USD 12.14bn, organic +6% about 2 pts above plan, adj. EPS +15% to 6.68, margin 24.5%) and 2026 guidance raised to adj. EPS 25.13-25.43; expanded FDA clearance for its EXENT blood-cancer assay (~1 Dec); stock still ~9% under the average analyst target. Screen 12-04: close 705.92, ret_120d +49.0% vs VWCE.DE +2.1% (best liquid non-held name), ret_20d +4.28% vs +1.88%, ret_60d +17.03% vs +1.26%, +24.7% vs SMA200, 2.2% off its 52w high, RSI 55.7 (not stretched), volatility 30.7%. Life-science tools add a new industry; next results expected late January.",
+      "risks": "A hawkish Fed (9 Dec) hitting richly valued growth (P/E ~36x); pharma/biotech capex or NIH funding cuts; overlaps healthcare with LLY (pharma vs tools). A close below the 8% trailing stop ends the idea.",
+      "sources": [
+        "https://www.valuethemarkets.com/news/thermo-fisher-nyse-tmo-raises-2026-outlook-after-q3",
+        "https://www.webull.com/news/16016193729618944",
+        "https://www.kitco.com/news/off-the-wire/2026-12-04/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets"
+      ]
+    }
+  ],
+  "watchlist": ["AMGN", "V", "RTX", "SAN.PA", "OPTIMA.AT", "PANW", "ANT"]
+}
