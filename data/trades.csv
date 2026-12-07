@@ -17,3 +17,5 @@ date,symbol,side,qty,price,currency,fx_usd_per_eur,value_eur,fee_eur,pnl_eur,cas
 2026-12-04,MUV2.DE,SELL,0.17301,566.2,EUR,1.08436,97.96,1.0,-4.04,2227.93,AI exit: Rotation rule (slots full once the user's ANT buy and LMT are counted): MUV2.DE 
 2026-12-04,VWCE.DE,SELL,9.493574,168.96,EUR,1.08436,1604.03,1.0,9.35,3830.96,cash parking: funds new buys
 2026-12-04,LMT,BUY,3.976395,625.72,USD,1.08436,2294.53,6.74,,1529.69,AI proposal
+2026-12-07,VWCE.DE,SELL,14.806067,166.24,EUR,1.08743,2461.36,1.0,-25.13,3990.05,cash parking: funds new buys
+2026-12-07,TMO,BUY,3.553984,702.02,USD,1.08743,2294.37,6.74,,1688.94,AI proposal
