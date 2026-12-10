@@ -199,7 +199,7 @@
    "from_52w_high": -9.87,
    "vol_ratio": 0.68,
    "volatility": 64.5,
-   "avg_daily_value": 3305114375,
+   "avg_daily_value": 3305531703,
    "score": 0.895
   },
   {
@@ -309,7 +309,7 @@
    "from_52w_high": -17.62,
    "vol_ratio": 0.98,
    "volatility": 32.1,
-   "avg_daily_value": 13367562654,
+   "avg_daily_value": 13368853903,
    "score": 0.499
   },
   {
@@ -510,7 +510,7 @@
    "from_52w_high": -9.87,
    "vol_ratio": 0.68,
    "volatility": 64.5,
-   "avg_daily_value": 3305114375,
+   "avg_daily_value": 3305531703,
    "score": 0.895
   },
   {
@@ -618,7 +618,7 @@
    "from_52w_high": -11.65,
    "vol_ratio": 1.33,
    "volatility": 87.1,
-   "avg_daily_value": 3082516303,
+   "avg_daily_value": 3082773759,
    "score": 0.826
   },
   {
@@ -744,7 +744,7 @@
    "from_52w_high": -3.42,
    "vol_ratio": 0.94,
    "volatility": 18.0,
-   "avg_daily_value": 1943325960,
+   "avg_daily_value": 1943381206,
    "score": 0.782
   },
   {
@@ -762,7 +762,7 @@
    "from_52w_high": -5.95,
    "vol_ratio": 0.79,
    "volatility": 18.1,
-   "avg_daily_value": 3023896099,
+   "avg_daily_value": 3023965520,
    "score": 0.778
   },
   {
@@ -798,7 +798,7 @@
    "from_52w_high": -1.75,
    "vol_ratio": 0.77,
    "volatility": 17.5,
-   "avg_daily_value": 14510379778,
+   "avg_daily_value": 14511818801,
    "score": 0.766
   },
   {
@@ -1266,7 +1266,7 @@
    "from_52w_high": -16.26,
    "vol_ratio": 0.73,
    "volatility": 47.0,
-   "avg_daily_value": 9131645840,
+   "avg_daily_value": 9133023064,
    "score": 0.637
   },
   {
@@ -1354,9 +1354,9 @@
    "vs_sma200": 3.76,
    "rsi14": 50.3,
    "from_52w_high": -9.32,
-   "vol_ratio": 0.73,
+   "vol_ratio": 0.74,
    "volatility": 38.6,
-   "avg_daily_value": 11041169580,
+   "avg_daily_value": 11042233262,
    "score": 0.601
   },
   {
@@ -1644,7 +1644,7 @@
    "from_52w_high": -17.62,
    "vol_ratio": 0.98,
    "volatility": 32.1,
-   "avg_daily_value": 13367562654,
+   "avg_daily_value": 13368853903,
    "score": 0.499
   },
   {
@@ -2022,7 +2022,7 @@
    "from_52w_high": -28.75,
    "vol_ratio": 1.14,
    "volatility": 72.9,
-   "avg_daily_value": 13441960194,
+   "avg_daily_value": 13445827335,
    "score": 0.368
   },
   {
@@ -2146,9 +2146,9 @@
    "vs_sma200": -14.75,
    "rsi14": 33.0,
    "from_52w_high": -41.8,
-   "vol_ratio": 1.39,
+   "vol_ratio": 1.4,
    "volatility": 40.4,
-   "avg_daily_value": 976672716,
+   "avg_daily_value": 979246913,
    "score": 0.332
   },
   {
@@ -2184,7 +2184,7 @@
    "from_52w_high": -47.99,
    "vol_ratio": 0.67,
    "volatility": 48.8,
-   "avg_daily_value": 886460479,
+   "avg_daily_value": 886479338,
    "score": 0.319
   },
   {
@@ -2200,9 +2200,9 @@
    "vs_sma200": -13.79,
    "rsi14": 46.2,
    "from_52w_high": -34.3,
-   "vol_ratio": 0.96,
+   "vol_ratio": 0.97,
    "volatility": 73.7,
-   "avg_daily_value": 9928196009,
+   "avg_daily_value": 9937222045,
    "score": 0.317
   },
   {
@@ -2220,7 +2220,7 @@
    "from_52w_high": -34.35,
    "vol_ratio": 1.42,
    "volatility": 49.7,
-   "avg_daily_value": 1666807103,
+   "avg_daily_value": 1666966143,
    "score": 0.313
   },
   {
@@ -2346,7 +2346,7 @@
    "from_52w_high": -29.82,
    "vol_ratio": 0.82,
    "volatility": 46.7,
-   "avg_daily_value": 10407111465,
+   "avg_daily_value": 10408844848,
    "score": 0.252
   },
   {
@@ -2364,7 +2364,7 @@
    "from_52w_high": -39.1,
    "vol_ratio": 1.09,
    "volatility": 130.1,
-   "avg_daily_value": 25645830639,
+   "avg_daily_value": 25657681787,
    "score": 0.246
   },
   {
@@ -2454,7 +2454,7 @@
    "from_52w_high": -30.87,
    "vol_ratio": 1.17,
    "volatility": 26.8,
-   "avg_daily_value": 1233797122,
+   "avg_daily_value": 1233855305,
    "score": 0.226
   },
   {
@@ -2488,9 +2488,9 @@
    "vs_sma200": -1.33,
    "rsi14": 44.8,
    "from_52w_high": -32.58,
-   "vol_ratio": 0.81,
+   "vol_ratio": 0.82,
    "volatility": 105.5,
-   "avg_daily_value": 18631420134,
+   "avg_daily_value": 18634605493,
    "score": 0.199
   },
   {
@@ -2526,7 +2526,7 @@
    "from_52w_high": -35.87,
    "vol_ratio": 0.72,
    "volatility": 64.1,
-   "avg_daily_value": 2036642452,
+   "avg_daily_value": 2036857347,
    "score": 0.188
   },
   {
@@ -2598,7 +2598,7 @@
    "from_52w_high": -28.34,
    "vol_ratio": 1.18,
    "volatility": 19.7,
-   "avg_daily_value": 1776158656,
+   "avg_daily_value": 1776206721,
    "score": 0.175
   },
   {
@@ -2616,7 +2616,7 @@
    "from_52w_high": -44.39,
    "vol_ratio": 0.82,
    "volatility": 29.7,
-   "avg_daily_value": 2202126017,
+   "avg_daily_value": 2202209334,
    "score": 0.174
   },
   {
@@ -2724,7 +2724,7 @@
    "from_52w_high": -35.59,
    "vol_ratio": 0.74,
    "volatility": 30.2,
-   "avg_daily_value": 1073422721,
+   "avg_daily_value": 1073505545,
    "score": 0.15
   },
   {
@@ -2760,7 +2760,7 @@
    "from_52w_high": -29.72,
    "vol_ratio": 0.98,
    "volatility": 79.5,
-   "avg_daily_value": 6149310455,
+   "avg_daily_value": 6151002241,
    "score": 0.139
   },
   {
@@ -2778,7 +2778,7 @@
    "from_52w_high": -51.6,
    "vol_ratio": 1.13,
    "volatility": 41.9,
-   "avg_daily_value": 1494583492,
+   "avg_daily_value": 1494790922,
    "score": 0.135
   },
   {
@@ -2850,7 +2850,7 @@
    "from_52w_high": -54.91,
    "vol_ratio": 0.77,
    "volatility": 90.6,
-   "avg_daily_value": 2735375015,
+   "avg_daily_value": 2735634169,
    "score": 0.062
   },
   {
@@ -2868,7 +2868,7 @@
    "from_52w_high": -61.28,
    "vol_ratio": 1.71,
    "volatility": 84.4,
-   "avg_daily_value": 1124991953,
+   "avg_daily_value": 1125405941,
    "score": 0.047
   },
   {
@@ -2886,7 +2886,7 @@
    "from_52w_high": -55.76,
    "vol_ratio": 0.9,
    "volatility": 92.2,
-   "avg_daily_value": 2568317238,
+   "avg_daily_value": 2568496496,
    "score": 0.039
   },
   {
@@ -2904,7 +2904,7 @@
    "from_52w_high": -44.48,
    "vol_ratio": 1.26,
    "volatility": 136.7,
-   "avg_daily_value": 55882489272,
+   "avg_daily_value": 55912097508,
    "score": 0.037
   },
   {
@@ -2922,7 +2922,7 @@
    "from_52w_high": -59.96,
    "vol_ratio": 1.06,
    "volatility": 82.5,
-   "avg_daily_value": 3295882178,
+   "avg_daily_value": 3297027684,
    "score": 0.037
   },
   {
