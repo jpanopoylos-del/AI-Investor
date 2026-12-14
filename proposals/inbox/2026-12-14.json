@@ -1,0 +1,30 @@
+{
+  "created_at": "2026-12-14T05:10:28Z",
+  "market_view": "Normal regime by the rules: screen 12-11 shows breadth 47.6% above SMA200, VWCE.DE +1.6% and SXR8.DE +2.4% vs SMA200 (also normal in the 12-09 screen); EQQQ.DE -0.95% is a tech signal only. Tone is risk-off after a hot November CPI and the Fed hike: S&P 500 -3.2% and Nasdaq -2.5% last week (Friday S&P +0.3%, Nasdaq +1.1% on a tech bounce), and this week brings expected rate hikes from the ECB (Thu), BoE and BoJ (Fri), plus Micron/Oracle earnings and a G20 with a possible Trump-Xi meeting. The book has 1 open slot but only ~EUR 675 free cash, so I fund one rotation: sell the two weakest/smallest legacy holdings (BOCHGR.AT lags VWCE on 20d and 60d; IBE.MC is worth EUR 131) and buy OPTIMA.AT, the strongest 6-month momentum name in the screen with 9M profit +34% and ROTE 28% - a same-sector upgrade inside Greek banks, which also benefit from higher ECB rates. The buy will be capped by free cash at roughly 9% of equity. PANW (+36% 20d, ~106x earnings, 80% volatility) and SHOP (71% volatility) pass the relative-strength rules but are too volatile for a 12% maximum stop; they stay on the watchlist. IPO radar: Renaissance lists no scheduled US IPOs (SB Energy, Aggreko, Wella, Tailored Brands on file without dates); nothing eligible. ANT (Anthropic - I'm not neutral, Anthropic makes Claude) stays on the watchlist.",
+  "proposals": [
+    {
+      "action": "SELL",
+      "symbol": "BOCHGR.AT",
+      "thesis": "Rotation rule (capacity for a passing candidate: 1 slot open but free cash only ~EUR 675, so the binding limit is cash): BOCHGR.AT is the weakest holding on relative strength - ret_20d -4.76% vs VWCE.DE -2.86%, ret_60d -1.61% vs -1.28%; P&L 0.0% since 26 Nov vs VWCE +0.9% from the 26 Nov close (+4.0% from 25 Nov close), held 12 sessions; worth EUR 599 (4% weight). Thesis not broken (9M profit +9%, RoTE guidance raised) but OPTIMA.AT offers the same Greek-bank exposure with far stronger growth and momentum. No dated catalyst before FY results in February.",
+      "sources": ["https://cyprus-mail.com/2026/11/05/bank-of-cyprus-raises-2026-profitability-target-after-e383m-nine-month-profit"]
+    },
+    {
+      "action": "SELL",
+      "symbol": "IBE.MC",
+      "thesis": "Rotation rule: position worth only EUR 131 (0.9% of equity, below EUR 300) that can't move the portfolio; ret_20d -2.87% vs VWCE.DE -2.86% and it sits 1.25% above its stop. Low-vol utility the beat-VWCE rules no longer favour; proceeds help fund OPTIMA.AT. No catalyst before FY results in late February.",
+      "sources": []
+    },
+    {
+      "action": "BUY",
+      "symbol": "OPTIMA.AT",
+      "size_pct": 0.15,
+      "stop_loss_pct": 0.09,
+      "take_profit_pct": 0.2,
+      "confidence": 0.55,
+      "thesis": "Optima bank's 9M-2026 net profit rose 33.8% to EUR 165m (79% of the >EUR 210m FY target with a quarter left), ROTE 27.8% vs ~25% guided, cost-to-income 22%; the Euroxx Securities acquisition adds fee income on top of guidance, and further ECB hikes support NII. Screen 12-11: best ret_120d in the screen at +59.62% vs VWCE.DE +0.79%, ret_20d +7.59% vs -2.86%, ret_60d +20.38% vs -1.28%, 2.3% off its 52w high, +39.6% vs SMA200, RSI 61.6 (not stretched), volatility 34.4%. Replaces BOCHGR.AT as the book's Greek-bank exposure; FY results not before late February. Size will be capped by free cash (~9% of equity).",
+      "risks": "Thin liquidity (ADV ~EUR 6.2m, close to the EUR 5m floor); after a +60% six-month run a risk-off week with three central-bank hikes could trigger profit-taking in Greek banks; an ECB pause or Greek political/rating news would hurt; small-bank concentration.",
+      "sources": ["https://quartr.com/events/optima-bank-s-a-optima-q3-2026_FPhKR016", "https://www.euro2day.gr/en/article/2349522/optima-bank-new-growth-prospects-from-the-acquisit", "https://live.euronext.com/en/financial-news/take-five-2026s-last-act"]
+    }
+  ],
+  "watchlist": ["PANW", "SHOP", "AMGN", "V", "SAN.PA", "PLTR", "RACE.MI", "ANT"]
+}
