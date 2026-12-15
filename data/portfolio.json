@@ -1,21 +1,8 @@
 {
-  "cash_eur": 2177.69216761817,
+  "cash_eur": 2109.4625944378877,
   "start_date": "2026-11-23",
-  "last_run_date": "2026-12-11",
+  "last_run_date": "2026-12-14",
   "positions": {
-    "IBE.MC": {
-      "symbol": "IBE.MC",
-      "currency": "EUR",
-      "qty": 5.710394513635336,
-      "entry_price": 22.790000915527344,
-      "entry_date": "2026-11-25",
-      "cost_eur": 131.13989619377162,
-      "stop_price": 22.743000507354736,
-      "target_price": 25.296901016235353,
-      "thesis": "Iberdrola grew 9M-2026 net profit ~10% to EUR 5.8bn on record investment and raised its 2026 outlook (targets a record year); screen shows a steady leader: +3.9% 20d, +13.7% 60d, 11.2% above SMA200, 3.7% off its 52w high, RSI 58, very low 16.4% volatility. Adds utilities/Spain exposure; FY results not due until late February.",
-      "last_price": 23.030000686645508,
-      "trail_pct": 0.05
-    },
     "PG": {
       "symbol": "PG",
       "currency": "USD",
@@ -26,33 +13,7 @@
       "stop_price": 168.22600173950195,
       "target_price": 194.05119384765626,
       "thesis": "P&G's Nov 19 Investor Day laid out a ~USD 10bn productivity/savings plan; Citi raised its target to USD 190 and TD Cowen set USD 180 (vs 169.60 close). Screen: +6.1% 20d, +18% 60d, 12.8% above SMA200, 2% off its 52w high, RSI 61, low 19.1% volatility. Defensive US staple diversifies away from EU financials; next earnings late January.",
-      "last_price": 173.05999755859375,
-      "trail_pct": 0.05
-    },
-    "BOCHGR.AT": {
-      "symbol": "BOCHGR.AT",
-      "currency": "EUR",
-      "qty": 57.635027499672276,
-      "entry_price": 10.399999618530273,
-      "entry_date": "2026-11-26",
-      "cost_eur": 600.4042640105735,
-      "stop_price": 9.94169960975647,
-      "target_price": 11.959999561309813,
-      "thesis": "Bank of Cyprus reported 9M-2026 profit of EUR 383m (+9%), RoTE 18.9%, and raised 2026 RoTE guidance to high-teens with a 70% payout plus up to 20% top-up. Screen 11-24: close 10.69, 2.7% off 52w high, +8.0% vs SMA200, above SMA50, RSI 51, volatility 26%, ADV EUR 6.2m. Adds Greek/Cypriot financials; next results with FY in February.",
-      "last_price": 10.399999618530273,
-      "trail_pct": 0.07
-    },
-    "BELA.AT": {
-      "symbol": "BELA.AT",
-      "currency": "EUR",
-      "qty": 22.704707298171666,
-      "entry_price": 26.399999618530273,
-      "entry_date": "2026-11-26",
-      "cost_eur": 600.4042640105735,
-      "stop_price": 26.790000724792478,
-      "target_price": 29.303999576568607,
-      "thesis": "Jumbo's Jan-Oct 2026 group sales rose 6.7% with October +13% (best month of the year, Greece +9% YTD); the EUR 1.00 special dividend already went ex on 16 Nov, so no distribution drop ahead. Screen 11-24: close 26.84, +9.6% vs SMA200, above SMA50, RSI 46, 6% off 52w high, very low 17% volatility, ADV EUR 8.6m. Defensive consumer name that diversifies away from banks.",
-      "last_price": 27.280000686645508,
+      "last_price": 172.72000122070312,
       "trail_pct": 0.05
     },
     "MA": {
@@ -65,7 +26,7 @@
       "stop_price": 630.0098931884766,
       "target_price": 767.5502471923827,
       "thesis": "Q3 beat on 29 Oct (net revenue +14% to USD 9.8bn, adj. EPS 5.31 vs 5.17) and a political overhang eased when a co-author of the Credit Card Competition Act lost his seat (3 Nov). Screen 11-27: close 666.96, 0.85% off its 52w high, +22% vs SMA200, +8.7% vs SMA50, +37% 120d, RSI 63, volatility 28%. Adds US payments/consumer-spending exposure we don't hold; next results expected late January.",
-      "last_price": 661.3300170898438,
+      "last_price": 656.6500244140625,
       "trail_pct": 0.07
     },
     "LLY": {
@@ -78,7 +39,7 @@
       "stop_price": 1314.2568359375,
       "target_price": 1649.1032885742186,
       "thesis": "China approved Lilly's oral GLP-1 orforglipron for weight loss (reported 12 Nov), ahead of Novo's oral Wegovy, opening a large new market for the pill. Screen 11-27: close 1392.38, 3.5% off its 52w high, +23.8% vs SMA200, +8.2% vs SMA50, +20% 60d, RSI 56 (not stretched), volatility 31%. Healthcare diversifies a book of insurance, utilities, staples, banks, retail, industrial gases and AI; next results not expected before early February.",
-      "last_price": 1374.8599853515625,
+      "last_price": 1363.3499755859375,
       "trail_pct": 0.08
     },
     "DIS": {
@@ -91,7 +52,7 @@
       "stop_price": 123.84809829711914,
       "target_price": 147.2344985961914,
       "thesis": "Q4 FY26 beat (reported 17 Nov): adj. EPS USD 1.77 vs ~1.67 est, revenue +16% to USD 25.95bn, streaming op. income USD 824m; FY27 guide of double-digit EPS growth, USD 9bn buybacks, dividend +33%; ten brokers raised targets to USD 130-143, still ~16x forward EPS. Screen 11-27: close 127.24, +14.7% 20d, +21.9% vs SMA200, RSI 71, volatility 29.6%. Beats VWCE on both 20d (+14.7% vs -2.0%) and 60d (+17.8% vs -1.4%). Adds media/parks exposure; next results in February.",
-      "last_price": 131.6999969482422,
+      "last_price": 132.2100067138672,
       "trail_pct": 0.07
     },
     "LMT": {
@@ -104,7 +65,7 @@
       "stop_price": 576.9411865234375,
       "target_price": 738.3495654296875,
       "thesis": "Lockheed struck an 850-jet F-35 deal with the Pentagon on 22 Oct, raised 2026 FCF guidance to ~USD 7.9bn, has a record USD 292bn backlog, and a Lot 20 signing before year-end (not in guidance) would lift 2026 numbers; Morgan Stanley turned bullish with ~40% upside. Screen 12-03: close 618.28, ret_20d +3.91% vs VWCE +2.89%, ret_60d +17.89% vs VWCE +3.34%, +9.2% vs SMA200, +8.6% vs SMA50, RSI 60, 8.6% off its 52w high, volatility 30.5%. Adds US defense, which the book doesn't hold; next results la",
-      "last_price": 610.3400268554688,
+      "last_price": 610.3099975585938,
       "trail_pct": 0.08
     },
     "TMO": {
@@ -117,13 +78,26 @@
       "stop_price": 657.0180224609376,
       "target_price": 828.383623046875,
       "thesis": "Q3 beat on 21 Oct (revenue +9% to USD 12.14bn, organic +6% about 2 pts above plan, adj. EPS +15% to 6.68, margin 24.5%) and 2026 guidance raised to adj. EPS 25.13-25.43; expanded FDA clearance for its EXENT blood-cancer assay (~1 Dec); stock still ~9% under the average analyst target. Screen 12-04: close 705.92, ret_120d +49.0% vs VWCE.DE +2.1% (best liquid non-held name), ret_20d +4.28% vs +1.88%, ret_60d +17.03% vs +1.26%, +24.7% vs SMA200, 2.2% off its 52w high, RSI 55.7 (not stretched), vola",
-      "last_price": 671.3400268554688,
+      "last_price": 672.3900146484375,
       "trail_pct": 0.08
+    },
+    "OPTIMA.AT": {
+      "symbol": "OPTIMA.AT",
+      "currency": "EUR",
+      "qty": 87.81991053542137,
+      "entry_price": 16.049999237060547,
+      "entry_date": "2026-12-14",
+      "cost_eur": 1410.5094970922385,
+      "stop_price": 14.605499305725099,
+      "target_price": 19.259999084472657,
+      "thesis": "Optima bank's 9M-2026 net profit rose 33.8% to EUR 165m (79% of the >EUR 210m FY target with a quarter left), ROTE 27.8% vs ~25% guided, cost-to-income 22%; the Euroxx Securities acquisition adds fee income on top of guidance, and further ECB hikes support NII. Screen 12-11: best ret_120d in the screen at +59.62% vs VWCE.DE +0.79%, ret_20d +7.59% vs -2.86%, ret_60d +20.38% vs -1.28%, 2.3% off its 52w high, +39.6% vs SMA200, RSI 61.6 (not stretched), volatility 34.4%. Replaces BOCHGR.AT as the bo",
+      "last_price": 15.539999961853027,
+      "trail_pct": 0.09
     }
   },
   "benchmark_qty": 91.42690646089875,
-  "benchmark_last": 164.8800048828125,
+  "benchmark_last": 164.8000030517578,
   "peak_equity": 15324.71744174821,
   "halted": false,
-  "last_fx": 1.0761945247650146
+  "last_fx": 1.0784927606582642
 }
