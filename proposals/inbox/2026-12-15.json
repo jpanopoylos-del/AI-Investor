@@ -1,0 +1,12 @@
+{
+  "created_at": "2026-12-15T05:10:22Z",
+  "market_view": "Normal regime, and the screen hasn't changed since yesterday's scan (as of 11 Dec): breadth 47.6% above SMA200, VWCE.DE +1.6% and SXR8.DE +2.4% above SMA200, EQQQ.DE -0.95% (a tech/AI-worry signal, not a regime signal). Macro: the Fed hiked 25bp to 4.00-4.25% on 9 Dec, and the ECB is expected to raise its deposit rate to 2.75% on 17 Dec, which supports bank NII (OPTIMA.AT). No new trades today. The book holds 7 picks, cash sits at the 10% floor and free cash is only EUR 616, so any >=15% buy would mean another rotation. No holding meets a sell rule. LLY ret_20d -3.67% vs VWCE -2.86%, but it trails VWCE by only ~3 points since 30 Nov (<4), and the $30bn buyback and retatrutide data keep the thesis intact. TMO (-4.2%, 6 sessions) had no adverse news. The passing candidates (AMGN ret_120d +36.1%, SAN.PA +31.0% on a UBS upgrade) would add to a book that is already ~27% healthcare, and V duplicates MA, so they stay on the watchlist. IPO radar: no US pricings last week. American Barrick Gold (~USD 6bn) has refreshed its filing but set no terms yet, so it's not eligible before 10 sessions after listing.",
+  "proposals": [],
+  "watchlist": [
+    "AMGN",
+    "SAN.PA",
+    "V",
+    "SHOP",
+    "SAP.DE"
+  ]
+}
