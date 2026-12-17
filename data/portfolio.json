@@ -1,5 +1,5 @@
 {
-  "cash_eur": 8761.5629014286,
+  "cash_eur": 2180.7795687706293,
   "start_date": "2026-11-23",
   "last_run_date": "2026-12-16",
   "positions": {
@@ -45,10 +45,10 @@
     "VWCE.DE": {
       "symbol": "VWCE.DE",
       "currency": "EUR",
-      "qty": 7.3152061412593135,
-      "entry_price": 161.67999267578125,
+      "qty": 47.270171075051366,
+      "entry_price": 164.21573333580687,
       "entry_date": "2026-12-16",
-      "cost_eur": 1183.7224753406358,
+      "cost_eur": 7764.5058079986065,
       "stop_price": 0.0,
       "target_price": 0.0,
       "thesis": "Cash parking: spare cash held in the benchmark ETF, managed automatically by the engine.",
