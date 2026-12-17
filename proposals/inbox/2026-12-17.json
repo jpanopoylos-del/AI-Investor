@@ -1,0 +1,13 @@
+{
+  "created_at": "2026-12-17T05:10:07Z",
+  "market_view": "Normal regime, but only just: breadth 40.7% above SMA200 (40.0% in the previous screen), VWCE.DE -0.38% and SXR8.DE +0.29% vs SMA200. Both are inside the 0-2% noise band, so not defensive. EQQQ.DE -2.43% is a tech signal only. The tape is weak (22.8% above SMA50, median 20d -5.7%). The Fed hiked to 4.00-4.25% on 9 Dec and signalled two more hikes in 2027, and the ECB decides today (17 Dec). Yesterday DIS, LMT and TMO were stopped out, after OPTIMA on 15 Dec, so cash is ~EUR 8.8k (parking will absorb it). No new buys today. Of the names that pass the beat-VWCE rules (VWCE ret_20d -2.03 / 60d -5.03 / 120d -2.00): PLTR, PANW, SHOP and ANET (63-79% volatility) can't be held with a stop of 12% or less. SAN.PA (120d +31.5%, RSI 68.6) is stalling under the EUR 100.80 resistance after guiding a slight 2027 EPS decline from its debt-funded Insmed deal (9 Dec). AMGN (120d +30.3%) has no fresh catalyst and would stack healthcare on LLY. V duplicates MA, OR.PA is a low-vol staple (12.9%), and DIS/TMO were just stopped out. All stay on the watchlist until the tape steadies. Holdings: no sell rule is met. LLY (13 sessions, ret_20d -5.97 vs VWCE -2.03) is -5.6% since 30 Nov vs VWCE about -3.6% from the 30 Nov open, a gap of ~2 pts, short of the 4 needed. It sits ~1% above its trailing stop, which the engine will handle, and Foundayo's FDA approval (11 Dec) keeps the thesis intact. MA (ret_20d -0.48) and PG (+0.62) beat VWCE's 20d, and MA added a USD 16bn buyback and a 15% dividend raise on 1 Dec. IPO radar: the US calendar is quiet (no sizable pricings; American Barrick Gold, est. USD 6bn, and Tailored Brands, est. USD 0.5bn, refreshed filings without terms), so no IPO is eligible yet.",
+  "proposals": [],
+  "watchlist": [
+    "SAN.PA",
+    "AMGN",
+    "V",
+    "RACE.MI",
+    "SAP.DE",
+    "SHOP"
+  ]
+}
