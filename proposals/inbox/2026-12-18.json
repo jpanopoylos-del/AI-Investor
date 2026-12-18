@@ -10,22 +10,14 @@
         "https://www.gurufocus.com/news/9259620/eli-lilly-stocks-fall-15-despite-eu-approval-of-foundayo-weightloss-pill",
         "https://unusualwhales.com/news/european-commission-approves-lilly-foundayo-pill-2026-12-16"
       ]
-    },
-    {
-      "action": "BUY",
-      "symbol": "OR.PA",
-      "size_pct": 0.12,
-      "stop_loss_pct": 0.05,
-      "take_profit_pct": 0.11,
-      "confidence": 0.55,
-      "thesis": "Brokers are lifting targets: Deutsche Bank upgraded from Sell to Hold (target EUR 360 -> 415) on 14 Dec, citing unexpectedly strong China market data, after DZ Bank raised to EUR 530 (8 Dec, Buy) and Goldman raised to EUR 500. Screen: close 454.35, 2.3% off its 52w high, +16.8% vs SMA200, RSI 54.7. Its returns beat VWCE.DE on all three windows: ret_20d +2.55 vs -2.20, ret_60d +19.41 vs -4.92, ret_120d +19.46 vs -2.57. Volatility 13.8% (lowest-risk way to add a leader in a defensive regime). Adds consumer/beauty and France next to US payments and staples. No results before FY sales in February.",
-      "risks": "A low-volatility staple can trail VWCE in a sharp risk-on rebound (the chip rally is one). China data can disappoint. At ~27x+ earnings the stock is above Deutsche Bank's target. The tight 5% stop can be hit by noise in a volatile tape.",
-      "sources": [
-        "https://www.ad-hoc-news.de/boerse/news/corporate-news/l-or-al-stock-deutsche-bank-raises-target-to-eur-415/70670662",
-        "https://www.ad-hoc-news.de/boerse/news/corporate-news/l-or-al-stock-dz-bank-raises-target-to-eur-530-keeps-buy-rating/70667698",
-        "https://www.ad-hoc-news.de/boerse/news/corporate-news/l-or-al-stock-goldman-sachs-raises-target-to-eur-500/70604357"
-      ]
     }
   ],
-  "watchlist": ["SAN.PA", "AMGN", "V", "SAP.DE", "SHOP", "RACE.MI"]
+  "watchlist": [
+    "SAN.PA",
+    "AMGN",
+    "V",
+    "SAP.DE",
+    "SHOP",
+    "RACE.MI"
+  ]
 }
