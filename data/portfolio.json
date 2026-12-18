@@ -1,5 +1,5 @@
 {
-  "cash_eur": 1461.1446314690165,
+  "cash_eur": 2218.168955920081,
   "start_date": "2026-11-23",
   "last_run_date": "2026-12-17",
   "positions": {
@@ -29,26 +29,13 @@
       "last_price": 645.77001953125,
       "trail_pct": 0.07
     },
-    "LLY": {
-      "symbol": "LLY",
-      "currency": "USD",
-      "qty": 1.3985185580840065,
-      "entry_price": 1409.489990234375,
-      "entry_date": "2026-11-30",
-      "cost_eur": 1815.2811810193778,
-      "stop_price": 1314.2568359375,
-      "target_price": 1649.1032885742186,
-      "thesis": "China approved Lilly's oral GLP-1 orforglipron for weight loss (reported 12 Nov), ahead of Novo's oral Wegovy, opening a large new market for the pill. Screen 11-27: close 1392.38, 3.5% off its 52w high, +23.8% vs SMA200, +8.2% vs SMA50, +20% 60d, RSI 56 (not stretched), volatility 31%. Healthcare diversifies a book of insurance, utilities, staples, banks, retail, industrial gases and AI; next results not expected before early February.",
-      "last_price": 1325.0,
-      "trail_pct": 0.08
-    },
     "VWCE.DE": {
       "symbol": "VWCE.DE",
       "currency": "EUR",
-      "qty": 41.05549090163022,
-      "entry_price": 164.21573333580687,
+      "qty": 46.7656273192443,
+      "entry_price": 164.8340859207071,
       "entry_date": "2026-12-16",
-      "cost_eur": 6743.694602877961,
+      "cost_eur": 7711.306488681292,
       "stop_price": 0.0,
       "target_price": 0.0,
       "thesis": "Cash parking: spare cash held in the benchmark ETF, managed automatically by the engine.",

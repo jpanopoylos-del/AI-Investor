@@ -32,3 +32,5 @@ date,symbol,side,qty,price,currency,fx_usd_per_eur,value_eur,fee_eur,pnl_eur,cas
 2026-12-17,VWCE.DE,BUY,39.954965,164.68,EUR,1.06975,6579.78,1.0,,2180.78,cash parking
 2026-12-18,VWCE.DE,SELL,6.21468,166.66,EUR,1.06963,1035.74,1.0,13.93,3215.52,cash parking: funds new buys
 2026-12-18,OR.PA,BUY,3.901154,449.45,EUR,1.06963,1753.37,1.0,,1461.14,AI proposal
+2026-12-18,LLY,SELL,1.398519,1322.0,USD,1.06872,1729.96,5.32,-90.64,3185.78,"AI exit: Laggard rule: held 14 sessions (since 30 Nov). ret_20d -5.97% vs VWCE.DE -2.20%,"
+2026-12-18,VWCE.DE,BUY,5.710136,169.28,EUR,1.06872,966.61,1.0,,2218.17,cash parking
