@@ -1,0 +1,31 @@
+{
+  "created_at": "2026-12-18T05:10:38Z",
+  "market_view": "Defensive regime by the rule: breadth is 38.6% above SMA200 in this screen and in the previous one (both below 40%). Note that today's screen (as_of 2026-12-17) has the same numbers as the 16 Dec screen (VWCE.DE close 161.68), while the engine shows VWCE closing at 166.34 on 17 Dec, so the screen looks a day stale and breadth may be better than it shows. VWCE.DE (-0.57%) and SXR8.DE (+0.19%) are within the 0-2% noise band versus SMA200. Macro: the ECB raised its deposit rate 25bp to 2.75% on 17 Dec (third hike this year, inflation forecast 3.1%), the BoE held 5-4, the Fed hiked on 9 Dec and signals more, the 10-year Treasury is near 4.9%, and the BoJ is expected to hike today; chips led a rebound on 16-17 Dec. Cash plus parking is ~69% of equity, so the defensive rule allows up to 2 buys at <=15%. I propose one: OR.PA, a low-volatility name with strong relative strength. Also SELL LLY on the laggard rule. MA and PG meet no sell rule. IPO radar: the US calendar is empty (no pricings in the week to 11 Dec, Renaissance Capital expects none of size before year-end; American Barrick Gold, est. USD 6bn, and Tailored Brands, est. USD 0.5bn, only refreshed filings), so no IPO is eligible or close.",
+  "proposals": [
+    {
+      "action": "SELL",
+      "symbol": "LLY",
+      "thesis": "Laggard rule: held 14 sessions (since 30 Nov). ret_20d -5.97% vs VWCE.DE -2.20%, and P&L since entry is -5.99% vs VWCE -0.9% from its 30 Nov open (167.84 -> 166.34), a gap of ~5.1 pts (>=4). In EUR terms the gap is ~3.7 pts, but the engine's pnl_pct is the rule metric. No dated catalyst within 2 weeks: FDA (11 Dec) and EU (16 Dec) Foundayo approvals are already out and the stock fell on the EU news; Q4 results not before early February. Last close 1325.00 is only ~0.8% above the 1314.26 trailing stop. Proceeds go to VWCE parking.",
+      "sources": [
+        "https://www.gurufocus.com/news/9259620/eli-lilly-stocks-fall-15-despite-eu-approval-of-foundayo-weightloss-pill",
+        "https://unusualwhales.com/news/european-commission-approves-lilly-foundayo-pill-2026-12-16"
+      ]
+    },
+    {
+      "action": "BUY",
+      "symbol": "OR.PA",
+      "size_pct": 0.12,
+      "stop_loss_pct": 0.05,
+      "take_profit_pct": 0.11,
+      "confidence": 0.55,
+      "thesis": "Brokers are lifting targets: Deutsche Bank upgraded from Sell to Hold (target EUR 360 -> 415) on 14 Dec, citing unexpectedly strong China market data, after DZ Bank raised to EUR 530 (8 Dec, Buy) and Goldman raised to EUR 500. Screen: close 454.35, 2.3% off its 52w high, +16.8% vs SMA200, RSI 54.7. Its returns beat VWCE.DE on all three windows: ret_20d +2.55 vs -2.20, ret_60d +19.41 vs -4.92, ret_120d +19.46 vs -2.57. Volatility 13.8% (lowest-risk way to add a leader in a defensive regime). Adds consumer/beauty and France next to US payments and staples. No results before FY sales in February.",
+      "risks": "A low-volatility staple can trail VWCE in a sharp risk-on rebound (the chip rally is one). China data can disappoint. At ~27x+ earnings the stock is above Deutsche Bank's target. The tight 5% stop can be hit by noise in a volatile tape.",
+      "sources": [
+        "https://www.ad-hoc-news.de/boerse/news/corporate-news/l-or-al-stock-deutsche-bank-raises-target-to-eur-415/70670662",
+        "https://www.ad-hoc-news.de/boerse/news/corporate-news/l-or-al-stock-dz-bank-raises-target-to-eur-530-keeps-buy-rating/70667698",
+        "https://www.ad-hoc-news.de/boerse/news/corporate-news/l-or-al-stock-goldman-sachs-raises-target-to-eur-500/70604357"
+      ]
+    }
+  ],
+  "watchlist": ["SAN.PA", "AMGN", "V", "SAP.DE", "SHOP", "RACE.MI"]
+}
