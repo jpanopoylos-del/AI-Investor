@@ -1,32 +1,18 @@
 {
   "as_of": "2026-12-18",
   "start_date": "2026-11-23",
-  "equity_eur": 14783.08,
-  "cash_eur": 2218.17,
-  "free_cash_for_new_buys_eur": 8656.35,
+  "equity_eur": 14766.08,
+  "cash_eur": 605.57,
+  "free_cash_for_new_buys_eur": 8079.07,
   "parked_eur": 7916.49,
-  "return_pct": -1.45,
+  "return_pct": -1.56,
   "starting_cash_eur": 15000,
   "benchmark": "VWCE.DE",
   "benchmark_return_pct": 3.18,
-  "drawdown_from_peak_pct": 3.53,
+  "drawdown_from_peak_pct": 3.65,
   "buying_halted": false,
   "open_slots": 7,
   "positions": [
-    {
-      "symbol": "PG",
-      "currency": "USD",
-      "entry_date": "2026-11-25",
-      "qty": 3.803467,
-      "entry_price": 173.26,
-      "last_close": 174.28,
-      "pnl_pct": 0.59,
-      "value_eur": 621.17,
-      "weight_pct": 4.2,
-      "stop_price": 168.226,
-      "target_price": 194.0512,
-      "thesis": "P&G's Nov 19 Investor Day laid out a ~USD 10bn productivity/savings plan; Citi raised its target to USD 190 and TD Cowen set USD 180 (vs 169.60 close). Screen: +6.1% 20d, +18% 60d, 12.8% above SMA200, 2% off its 52w high, RSI 61, low 19.1% volatility. Defensive US staple diversifies away from EU financials; next earnings late January."
-    },
     {
       "symbol": "MA",
       "currency": "USD",
@@ -35,7 +21,7 @@
       "entry_price": 667.435,
       "last_close": 654.8,
       "pnl_pct": -1.89,
-      "value_eur": 2265.3,
+      "value_eur": 2259.74,
       "weight_pct": 15.3,
       "stop_price": 630.0099,
       "target_price": 767.5502,
@@ -69,27 +55,42 @@
       "stop_price": 429.0675,
       "target_price": 498.8895,
       "thesis": "Brokers are lifting targets: Deutsche Bank upgraded from Sell to Hold (target EUR 360 -> 415) on 14 Dec, citing unexpectedly strong China market data, after DZ Bank raised to EUR 530 (8 Dec, Buy) and Goldman raised to EUR 500. Screen: close 454.35, 2.3% off its 52w high, +16.8% vs SMA200, RSI 54.7. Its returns beat VWCE.DE on all three windows: ret_20d +2.55 vs -2.20, ret_60d +19.41 vs -4.92, ret_120d +19.46 vs -2.57. Volatility 13.8% (lowest-risk way to add a leader in a defensive regime). Adds"
+    },
+    {
+      "symbol": "AMGN",
+      "currency": "USD",
+      "entry_date": "2026-12-21",
+      "qty": 5.050406,
+      "entry_price": 470.72,
+      "last_close": 470.72,
+      "pnl_pct": 0.0,
+      "value_eur": 2222.33,
+      "weight_pct": 15.1,
+      "stop_price": 433.0624,
+      "target_price": 555.4496,
+      "thesis": "Brokers are raising targets: UBS lifted its target to USD 550 (Buy) on 18 Dec and Wells Fargo upgraded to Overweight on 2 Dec (it sees ~8% annual revenue growth to 2031). The Q3 beat (EPS 6.45 vs 5.79) and a positive Phase 3 result for dazodalibep in Sjogren's are further support, and MariTide Phase 3 data in 1H27 is the next catalyst. Screen 12-18: close 475.54, 2% off its 52w high, +21% vs SMA200, RSI 55.7, volatility 30%. Relative strength vs VWCE.DE: ret_20d +8.37 vs +0.97, ret_60d +17.12 vs"
     }
   ],
   "todays_decisions": [
     {
-      "run_date": "2026-12-18",
-      "proposal_date": "2026-12-18",
-      "action": "BUY",
-      "symbol": "OR.PA",
+      "run_date": "2026-12-21",
+      "proposal_date": "2026-12-21",
+      "action": "SELL",
+      "symbol": "PG",
       "status": "FILLED",
-      "reason": "bought \u20ac1753 at open 449.45, stop -5%, target +11%",
-      "thesis": "Brokers are lifting targets: Deutsche Bank upgraded from Sell to Hold (target EUR 360 -> 415) on 14 Dec, citing unexpectedly strong China market data, after DZ Bank raised to EUR 530 (8 Dec, Buy) and Goldman raised to EUR 500. Screen: close 454.35, 2.3% off its 52w high, +16.8% vs SMA200, RSI 54.7. "
+      "reason": "sold at open 174.05",
+      "thesis": "Rotation under the concentration limit adopted 21 Dec 2026 (at most 2 US picks): buying AMGN would make a third US pick next to MA and PG. Rotation test: AMGN ret_120d +31.32 vs PG +18.85 (+12.5 pts, \u226510). PG is the weakest US holding: a low-volatility staple (12.4% vol) with P&L +0.6% since 25 Nov "
     },
     {
-      "run_date": "2026-12-18",
-      "proposal_date": "2026-12-18",
-      "action": "SELL",
-      "symbol": "LLY",
+      "run_date": "2026-12-21",
+      "proposal_date": "2026-12-21",
+      "action": "BUY",
+      "symbol": "AMGN",
       "status": "FILLED",
-      "reason": "sold at open 1322.00",
-      "thesis": "Laggard rule: held 14 sessions (since 30 Nov). ret_20d -5.97% vs VWCE.DE -2.20%, and P&L since entry is -5.99% vs VWCE -0.9% from its 30 Nov open (167.84 -> 166.34), a gap of ~5.1 pts (>=4). In EUR terms the gap is ~3.7 pts, but the engine's pnl_pct is the rule metric. No dated catalyst within 2 wee"
+      "reason": "bought \u20ac2222 at open 470.72, stop -8%, target +18%",
+      "thesis": "Brokers are raising targets: UBS lifted its target to USD 550 (Buy) on 18 Dec and Wells Fargo upgraded to Overweight on 2 Dec (it sees ~8% annual revenue growth to 2031). The Q3 beat (EPS 6.45 vs 5.79) and a positive Phase 3 result for dazodalibep in Sjogren's are further support, and MariTide Phase"
     }
   ],
-  "discovery_notes": []
+  "discovery_notes": [],
+  "live_update": "2026-12-21 (fills at today's open recorded intraday; closing prices after the nightly run)"
 }
