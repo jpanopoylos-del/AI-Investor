@@ -1,0 +1,22 @@
+{
+  "created_at": "2026-12-21T05:10:22Z",
+  "market_view": "Normal regime: breadth is 51.7% above SMA200 (up from 38.6%), VWCE.DE is +2.31% and SXR8.DE +3.51% above SMA200. US stocks rebounded for a third session on Fri 18 Dec (S&P 500 +1.46%, about +3% on the week, all sectors up), but the Fed is still in a hiking cycle with the 10-year near 4.9%, and this week has thin holiday trading. Last week's stop-outs (DIS, LMT, TMO, OPTIMA) argue for picking lower-volatility leaders over 65%+ volatility momentum names. So one new idea: AMGN, healthcare (not held), with strong relative strength on all three windows. No sell rule applies to the holdings: PG, MA and OR.PA all beat VWCE on ret_20d, and the December card-data leak hit third-party processors, not Mastercard's network. IPO radar: the US calendar is empty into year-end (Renaissance Capital: no pricings, no sizable deals scheduled; American Barrick Gold ~USD 6bn has filed but not set terms). The search turned up no sizable EU IPO, so nothing is eligible.",
+  "proposals": [
+    {
+      "action": "BUY",
+      "symbol": "AMGN",
+      "size_pct": 0.15,
+      "stop_loss_pct": 0.08,
+      "take_profit_pct": 0.18,
+      "confidence": 0.55,
+      "thesis": "Brokers are raising targets: UBS lifted its target to USD 550 (Buy) on 18 Dec and Wells Fargo upgraded to Overweight on 2 Dec (it sees ~8% annual revenue growth to 2031). The Q3 beat (EPS 6.45 vs 5.79) and a positive Phase 3 result for dazodalibep in Sjogren's are further support, and MariTide Phase 3 data in 1H27 is the next catalyst. Screen 12-18: close 475.54, 2% off its 52w high, +21% vs SMA200, RSI 55.7, volatility 30%. Relative strength vs VWCE.DE: ret_20d +8.37 vs +0.97, ret_60d +17.12 vs -1.46, ret_120d +31.32 vs +0.90. Adds healthcare, which we don't hold. Q4 results are not until February.",
+      "risks": "It trades above the average analyst target (~USD 438-449), so further gains need upgrades. Other risks: drug-pricing politics, biosimilar erosion of Prolia/XGEVA, money rotating to higher-beta biotech, and USD weakness against the EUR. A close below ~USD 438 (stop) ends the idea.",
+      "sources": [
+        "https://www.dailypolitical.com/2026/12/18/amgen-nasdaqamgn-stock-gets-price-target-boost-from-ubs-group.html",
+        "https://journalarta.com/en/2026/12/03/amgen-closes-at-one-year-high-of-482-40-after-upgrade/",
+        "https://api.finexus.net/api/news/earnings/139368/html"
+      ]
+    }
+  ],
+  "watchlist": ["SHOP", "SAN.PA", "V", "SAP.DE", "PLTR", "RACE.MI", "TMO", "DIS"]
+}
