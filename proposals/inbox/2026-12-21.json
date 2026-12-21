@@ -1,7 +1,15 @@
 {
   "created_at": "2026-12-21T05:10:22Z",
-  "market_view": "Normal regime: breadth is 51.7% above SMA200 (up from 38.6%), VWCE.DE is +2.31% and SXR8.DE +3.51% above SMA200. US stocks rebounded for a third session on Fri 18 Dec (S&P 500 +1.46%, about +3% on the week, all sectors up), but the Fed is still in a hiking cycle with the 10-year near 4.9%, and this week has thin holiday trading. Last week's stop-outs (DIS, LMT, TMO, OPTIMA) argue for picking lower-volatility leaders over 65%+ volatility momentum names. So one new idea: AMGN, healthcare (not held), with strong relative strength on all three windows. No sell rule applies to the holdings: PG, MA and OR.PA all beat VWCE on ret_20d, and the December card-data leak hit third-party processors, not Mastercard's network. IPO radar: the US calendar is empty into year-end (Renaissance Capital: no pricings, no sizable deals scheduled; American Barrick Gold ~USD 6bn has filed but not set terms). The search turned up no sizable EU IPO, so nothing is eligible.",
+  "market_view": "Normal regime: breadth is 51.7% above SMA200 (up from 38.6%), VWCE.DE is +2.31% and SXR8.DE +3.51% above SMA200. US stocks rebounded for a third session on Fri 18 Dec (S&P 500 +1.46%, about +3% on the week, all sectors up), but the Fed is still in a hiking cycle with the 10-year near 4.9%, and this week has thin holiday trading. Last week's stop-outs (DIS, LMT, TMO, OPTIMA) argue for picking lower-volatility leaders over 65%+ volatility momentum names. So one new idea: AMGN, healthcare (not held), with strong relative strength on all three windows. No sell rule applies to the holdings: PG, MA and OR.PA all beat VWCE on ret_20d, and the December card-data leak hit third-party processors, not Mastercard's network. IPO radar: the US calendar is empty into year-end (Renaissance Capital: no pricings, no sizable deals scheduled; American Barrick Gold ~USD 6bn has filed but not set terms). The search turned up no sizable EU IPO, so nothing is eligible. Update after the 21 Dec rule changes: also SELL PG so that AMGN does not become a third US pick (new limit of 2 per country).",
   "proposals": [
+    {
+      "action": "SELL",
+      "symbol": "PG",
+      "thesis": "Rotation under the concentration limit adopted 21 Dec 2026 (at most 2 US picks): buying AMGN would make a third US pick next to MA and PG. Rotation test: AMGN ret_120d +31.32 vs PG +18.85 (+12.5 pts, ≥10). PG is the weakest US holding: a low-volatility staple (12.4% vol) with P&L +0.6% since 25 Nov vs VWCE +4.6% over the same days (24 Nov close 161.88 → 169.28 on 18 Dec), worth only €621 (4% of equity). Proceeds go to VWCE parking/AMGN.",
+      "sources": [
+        "https://www.dailypolitical.com/2026/12/18/amgen-nasdaqamgn-stock-gets-price-target-boost-from-ubs-group.html"
+      ]
+    },
     {
       "action": "BUY",
       "symbol": "AMGN",
@@ -18,5 +26,14 @@
       ]
     }
   ],
-  "watchlist": ["SHOP", "SAN.PA", "V", "SAP.DE", "PLTR", "RACE.MI", "TMO", "DIS"]
+  "watchlist": [
+    "SHOP",
+    "SAN.PA",
+    "V",
+    "SAP.DE",
+    "PLTR",
+    "RACE.MI",
+    "TMO",
+    "DIS"
+  ]
 }

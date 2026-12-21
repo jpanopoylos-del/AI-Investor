@@ -10,7 +10,7 @@ start_date: null              # set automatically on the first run
 # Position sizing
 max_positions: 10             # raised from 8 on 27 Nov 2026 (user): tiny legacy positions were blocking slots
 max_position_pct: 0.20        # one position ≤ 20% of portfolio value
-min_cash_pct: 0.10            # always keep ≥ 10% in cash
+min_cash_pct: 0.03            # lowered from 0.10 on 21 Dec 2026 (user): ~15% idle cash cost ~€70 vs a fully invested VWCE
 min_trade_eur: 200            # raised from 50 on 27 Nov 2026 (user): keeps the €1 fee ≤0.5%
 max_new_buys_per_day: 2
 
@@ -22,6 +22,9 @@ default_take_profit_pct: 0.20
 max_holding_days: 60          # force-close stale ideas (not winners whose stop is locked above entry)
 # Let winners run (added 1 Dec 2026, user decision: optimise to beat the benchmark)
 trailing_stop: true           # after each close the stop rises to close × (1 − trail); it never falls
+stop_on_close: true           # added 21 Dec 2026 (user): a stop triggers only on a CLOSE ≤ stop and sells at the
+                              # next open (cash re-parked at that open). On 16 Dec intraday stops sold DIS/LMT/TMO at the
+                              # sell-off low and the cash missed the 17 Dec rebound (~€480 of the gap vs VWCE).
 let_winners_run: true         # at the target: no sale — trail halves, stop locks in, new target set higher
 
 # Circuit breaker: if the portfolio falls this far below its peak,
@@ -45,7 +48,7 @@ fx_fee_pct: 0.0025            # 0.25% extra on non-EUR (USD) trades
 # No stop/target/time exit, no position slot, no 20% cap, not a daily buy.
 # The AI can't trade it directly. Set to null to switch off.
 cash_parking_symbol: VWCE.DE
-cash_parking_buffer_pct: 0.05     # extra cash kept on top of min_cash_pct (fewer round trips)
+cash_parking_buffer_pct: 0.02     # extra cash kept on top of min_cash_pct (fewer round trips); 0.05 → 0.02 on 21 Dec 2026
 cash_parking_min_eur: 300         # don't park or unpark less than this (€1 fee each way)
 cash_parking_from: 2026-11-30     # first session it runs (not backdated before the switch-on)
 

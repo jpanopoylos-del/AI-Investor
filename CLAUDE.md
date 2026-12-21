@@ -54,6 +54,13 @@ If `summary.json` doesn't exist yet the portfolio hasn't started: you may still 
        If an idea doesn't deserve ≥0.15, leave the money in VWCE and don't propose it.
      In a **defensive** regime the defensive-regime limits above still apply and low-vol names are fine.
      Diversify by sector versus what is held.
+   - **Concentration limits (adopted 21 Dec 2026, user decision).** At most **2 stock picks from the same country**
+     (all US listings count as one country) and at most **2 from the same sector**, counting holdings plus today's buys
+     (VWCE parking excluded). Why: on 16 Dec three US large caps (DIS, LMT, TMO) hit their stops in the same sell-off,
+     because six of the picks were US names that fell together and in the same weaker dollar. If a strong candidate would break a limit, propose it
+     only together with a SELL of the weaker same-country/sector holding (rotation rule below), otherwise keep it on the watchlist.
+   - **Prefer the EUR listing** when two candidates are otherwise about equal: a US round trip costs ~0.6% (0.25% FX each
+     way + €1), a EUR one ~€2. Never pick a weaker idea just because it is in EUR.
    - **Cash parking (engine-managed since 30 Nov 2026).** Spare cash sits in VWCE.DE automatically
      (`summary.json → parked_eur`, position marked `cash_parking: true`). It doesn't use a slot, and
      `free_cash_for_new_buys_eur` already includes it: the engine sells as much of it as a new buy needs.
@@ -71,9 +78,11 @@ If `summary.json` doesn't exist yet the portfolio hasn't started: you may still 
    - **Laggard vs VWCE:** held ≥10 trading days **and** both its `ret_20d` < VWCE.DE's `ret_20d` in `screen.json`
      **and** its P&L since entry trails VWCE over the same days by ≥4 points → `SELL`, unless a dated catalyst is due within ~2 weeks.
      Selling costs only ~€1–3 because the proceeds go straight into VWCE parking, so a dead-money pick is pure drag.
-   - **Rotation when slots are full:** if a candidate passes step 4 and the beat-VWCE rules but `open_slots` is 0, `SELL` the
-     weakest holding (lowest relative strength, or a position worth < €300 that can't move the portfolio) in the same file.
-     The engine processes SELLs before BUYs, so the slot is free for the buy.
+   - **Rotation when slots are full (or a concentration limit binds):** `SELL` the weakest holding (lowest relative
+     strength, or a position worth < €300 that can't move the portfolio) in the same file as the buy, **only if the
+     candidate is clearly stronger**: its `ret_120d` beats the holding's by ≥10 points, or the holding meets the laggard
+     rule. Don't rotate between two similar names; every sale and re-buy costs fees and resets the trailing stop
+     (tightened 21 Dec 2026, user decision). The engine processes SELLs before BUYs, so the slot is free for the buy.
    - Don't sell on normal noise inside the stop. Every SELL thesis names which rule above applies and the numbers.
 3. **Find candidates.** Start from `top_momentum`, `oversold_in_uptrend`, `unusual_volume`. Shortlist ≤6.
    You may add a name outside the universe if news justifies it, but it must be a liquid USD (US) or EUR
@@ -102,9 +111,15 @@ If `summary.json` doesn't exist yet the portfolio hasn't started: you may still 
 
 - Use numbers from `screen.json` for prices/trends; web search for *news*, not for prices.
 - Don't use hindsight: base everything on information available now.
-- Risk per idea: choose `stop_loss_pct` 0.05–0.12 based on the stock's `volatility`
-  (≈ 1.5–2× its typical weekly move). It is also the trailing distance. `take_profit_pct` should be ≥ 2× the stop;
-  it's the first checkpoint where the trail tightens, not an exit.
+- Risk per idea: choose `stop_loss_pct` **0.08–0.12** at ≈ **2–2.5× the typical weekly move**
+  (weekly move ≈ `volatility` / 7.2, e.g. 30% vol → ~4.2%/week → stop 0.09–0.10; IPOs 0.10–0.12). It is also the
+  trailing distance. `take_profit_pct` should be ≥ 2× the stop; it's the first checkpoint where the trail tightens, not an exit.
+  **Stops trigger on the close** (engine `stop_on_close`, since 21 Dec 2026): a close at or below the stop flags the position
+  (`exit_pending` in `summary.json`) and it is sold at the next open, with the cash going straight back into VWCE parking.
+  Intraday dips no longer sell. A gap down at the open below the stop still sells at that open.
+  Don't buy a name whose `volatility` needs a stop wider than 0.12 (roughly vol > 60%) unless the size is ≤0.10.
+  Why (lessons to 21 Dec 2026): 1.5–2× stops on intraday lows sold OPTIMA a day after buying it, and DIS/LMT/TMO at the
+  16 Dec low. All of them were back above the sale price within days, and that week cost ~€480 of the gap vs VWCE.
 - Size: `size_pct` 0.15–0.20 in a normal regime (see the beat-VWCE rules in step 1); 0.10–0.15 in a defensive
   regime or for IPOs (≤0.10). Rather than a small, low-confidence buy, propose nothing: parked cash already earns VWCE.
 - Respect `open_slots` and `free_cash_for_new_buys_eur` in the summary — proposals beyond them get rejected.

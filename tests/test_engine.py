@@ -28,6 +28,10 @@ def proj(tmp_path):
     return tmp_path
 
 
+def _keep(e):
+    return e.rules["min_cash_pct"] + e.rules["cash_parking_buffer_pct"]
+
+
 def propose(root, day, proposals, created="T05:30:00Z"):
     doc = {"created_at": day + created, "market_view": "test", "proposals": proposals}
     (root / "proposals" / "inbox" / f"{day}.json").write_text(json.dumps(doc))
@@ -284,7 +288,7 @@ def test_parking_sweeps_spare_cash_and_skips_slots_and_stops(proj):
     e, _ = run(proj, "2026-11-03")
     p = e.state.positions["VWCE.DE"]
     eq = summary(proj)["equity_eur"]
-    assert e.state.cash_eur == pytest.approx(0.15 * eq, rel=0.05)      # min cash 10% + buffer 5%
+    assert e.state.cash_eur == pytest.approx(_keep(e) * eq, rel=0.05)   # min cash + buffer
     assert summary(proj)["open_slots"] == e.rules["max_positions"]       # no slot used
     assert summary(proj)["free_cash_for_new_buys_eur"] > 0.8 * eq        # parked money counts as free
     p.stop_price = 1e9                                                   # would trigger for a normal position
@@ -303,7 +307,7 @@ def test_parking_is_sold_to_fund_a_buy_and_cash_adds_up(proj):
     e, _ = run(proj, "2026-11-04")
     assert {"SAP.DE", "MSFT"} <= set(e.state.positions)
     assert all(d["status"] == "FILLED" for d in e.decisions)
-    assert e.state.cash_eur >= 0.10 * summary(proj)["equity_eur"] - 1
+    assert e.state.cash_eur >= e.rules["min_cash_pct"] * summary(proj)["equity_eur"] - 1
     sells = [l for l in (proj / "data" / "trades.csv").read_text().splitlines() if ",SELL," in l]
     assert sells and all("cash parking" in l for l in sells)
     s = summary(proj)
@@ -336,7 +340,7 @@ def test_live_parks_after_eu_open_and_reserves_waiting_us_buys(proj):
     run(proj, "2026-11-02")                                  # nightly already sees tomorrow's proposal
     e, _ = live(proj, "2026-11-03T08:20:00Z")                # Xetra open, NY not
     eq = e.state.cash_eur + e.park_value()
-    assert e.state.cash_eur == pytest.approx(0.35 * eq, rel=0.05)       # 10% + 5% + 20% for MSFT
+    assert e.state.cash_eur == pytest.approx((_keep(e) + 0.20) * eq, rel=0.05)   # min cash + buffer + 20% for MSFT
     e, _ = live(proj, "2026-11-03T15:00:00Z")
     assert "MSFT" in e.state.positions
     assert not [l for l in (proj / "data" / "trades.csv").read_text().splitlines() if ",SELL," in l]
@@ -429,3 +433,59 @@ def test_old_positions_get_trail_from_entry_and_stop(tmp_path):
     (tmp_path / "p.json").write_text(json.dumps(d))
     st = State.load(tmp_path / "p.json", 0)
     assert st.positions["X"].trail_pct == pytest.approx(0.07)
+
+
+class DipDay(FakeProvider):
+    """Normal prices, but on `day` AMD's intraday Low (and optionally its Close) drops 20%."""
+    def __init__(self, day, close_too=False):
+        super().__init__(); self.day = day; self.close_too = close_too
+    def history(self, symbols, start, end):
+        out = super().history(symbols, start, end)
+        if "AMD" in out:
+            df = out["AMD"].copy()
+            cols = ["Low", "Close"] if self.close_too else ["Low"]
+            df.loc[df.index == self.day, cols] *= 0.80
+            out["AMD"] = df
+        return out
+
+
+def test_stop_on_close_ignores_intraday_dip(proj):
+    prov = DipDay(date(2026, 11, 5))
+    run(proj, "2026-11-02", prov)
+    propose(proj, "2026-11-03", [{"action": "BUY", "symbol": "AMD", "stop_loss_pct": 0.05}])
+    run(proj, "2026-11-03", prov); run(proj, "2026-11-04", prov)
+    e, _ = run(proj, "2026-11-05", prov)
+    p = e.state.positions["AMD"]                       # Low went far below the stop, the close didn't
+    assert not p.exit_pending
+
+
+def test_stop_on_close_sells_at_next_open_and_reparks(proj):
+    rules = proj / "config" / "rules.yaml"
+    import re
+    txt = re.sub(r"(?m)^cash_parking_symbol:.*$", "cash_parking_symbol: VWCE.DE", rules.read_text())
+    txt = re.sub(r"(?m)^cash_parking_min_eur:.*$", "cash_parking_min_eur: 20", txt)   # €1,000 test book
+    rules.write_text(re.sub(r"(?m)^cash_parking_from:.*$", "cash_parking_from: 2026-11-01", txt))
+    prov = DipDay(date(2026, 11, 5), close_too=True)
+    run(proj, "2026-11-02", prov)
+    propose(proj, "2026-11-03", [{"action": "BUY", "symbol": "AMD", "stop_loss_pct": 0.05}])
+    run(proj, "2026-11-03", prov); run(proj, "2026-11-04", prov)
+    e, _ = run(proj, "2026-11-05", prov)
+    assert e.state.positions["AMD"].exit_pending          # flagged at the close, not sold yet
+    assert "closed below stop" in summary(proj)["positions"][[x["symbol"] for x in summary(proj)["positions"]].index("AMD")]["exit_pending"]
+    e, _ = run(proj, "2026-11-06", prov)
+    assert "AMD" not in e.state.positions
+    rows = (proj / "data" / "trades.csv").read_text().splitlines()
+    sell = [l for l in rows if ",AMD,SELL," in l][0]
+    assert sell.startswith("2026-11-06") and "next open" in sell
+    assert any(l.startswith("2026-11-06") and "cash parking" in l and ",BUY," in l for l in rows)
+
+
+def test_intraday_stop_still_available_when_switched_off(proj):
+    rules = proj / "config" / "rules.yaml"
+    rules.write_text(rules.read_text().replace("stop_on_close: true", "stop_on_close: false"))
+    prov = DipDay(date(2026, 11, 5))
+    run(proj, "2026-11-02", prov)
+    propose(proj, "2026-11-03", [{"action": "BUY", "symbol": "AMD", "stop_loss_pct": 0.05}])
+    run(proj, "2026-11-03", prov); run(proj, "2026-11-04", prov)
+    e, _ = run(proj, "2026-11-05", prov)
+    assert "AMD" not in e.state.positions

@@ -5,7 +5,9 @@ Daily cycle (run once per trading day, after the US close):
 
   1. OPEN   – exits for gaps: if a stock opens below its stop / above target, sell at the open
   2. OPEN   – execute AI proposals written BEFORE the open (sells first, then buys)
-  3. DAY    – intraday exits: stop-loss hit (Low ≤ stop) or target hit (High ≥ target)
+  3. DAY    – exits: stop-loss (with stop_on_close: a CLOSE ≤ stop flags the position and
+               it is sold at the next open, where its cash is re-parked at once; otherwise
+               an intraday Low ≤ stop sells at the stop) or target hit (High ≥ target)
   4. CLOSE  – value everything at the close, update benchmark, save history
 
 Live mode (engine/live.py, hourly during market hours): steps 1–2 run as soon
@@ -72,6 +74,7 @@ class Position:
     thesis: str = ""
     last_price: float = 0.0     # last close, local currency
     trail_pct: float = 0.0      # trailing-stop distance (0 = derive from entry/stop on load)
+    exit_pending: str = ""      # stop_on_close: closed below its stop → sold at the next open
 
 
 @dataclass
@@ -478,7 +481,9 @@ class Engine:
             self.gap_exit_one(s, p, float(b["Open"]))
 
     def gap_exit_one(self, s: str, p: Position, o: float):
-        if o <= p.stop_price:
+        if p.exit_pending:                     # closed below its stop yesterday → sell at this open
+            self.sell(s, o, p.exit_pending)
+        elif o <= p.stop_price:
             self.sell(s, o, "trailing stop (gapped down at open)" if p.stop_price >= p.entry_price
                       else "stop-loss (gapped down at open)")
         elif o >= p.target_price:
@@ -517,15 +522,26 @@ class Engine:
             b = self.bar(s)
             if b is None:
                 continue
+            on_close = self.rules.get("stop_on_close", False)
+            # With stop_on_close only the CLOSE counts (intraday dips in a sell-off don't sell);
+            # the position is flagged and sold at the next open, where its cash is re-parked.
+            hit = (lambda: float(b["Close"]) <= p.stop_price) if on_close else (lambda: float(b["Low"]) <= p.stop_price)
+            kind = lambda extra="": ("trailing stop" if p.stop_price >= p.entry_price else "stop-loss") + extra
             # If both levels were touched we can't know which came first → assume the worse one.
-            if float(b["Low"]) <= p.stop_price:
-                self.sell(s, p.stop_price, "trailing stop" if p.stop_price >= p.entry_price else "stop-loss")
+            if hit():
+                if on_close:
+                    p.exit_pending = kind(" (closed below stop, sold at next open)")
+                else:
+                    self.sell(s, p.stop_price, kind())
             elif float(b["High"]) >= p.target_price:
                 if not self.let_run(p, p.target_price):
                     self.sell(s, p.target_price, "take-profit")
-                elif float(b["Low"]) <= p.stop_price:
-                    # order unknown after the target touch → assume the worse case: the new stop was hit
-                    self.sell(s, p.stop_price, "trailing stop (after reaching target)")
+                elif hit():
+                    if on_close:
+                        p.exit_pending = "trailing stop (after reaching target; closed below stop, sold at next open)"
+                    else:
+                        # order unknown after the target touch → assume the worse case: the new stop was hit
+                        self.sell(s, p.stop_price, "trailing stop (after reaching target)")
             else:
                 held = (self.today - date.fromisoformat(p.entry_date)).days
                 winner = self.rules.get("let_winners_run") and p.stop_price >= p.entry_price
@@ -735,6 +751,7 @@ class Engine:
                 "value_eur": round(val, 2), "weight_pct": round(val / equity * 100, 1),
                 "stop_price": round(p.stop_price, 4), "target_price": round(p.target_price, 4),
                 "thesis": p.thesis,
+                **({"exit_pending": p.exit_pending} if p.exit_pending else {}),
                 **({"cash_parking": True} if self.is_park(p.symbol) else {}),
             })
         parked = sum(to_eur(p.qty * p.last_price, p.currency, self.fx)
