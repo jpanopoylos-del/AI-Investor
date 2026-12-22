@@ -1,0 +1,23 @@
+{
+  "created_at": "2026-12-22T05:10:13Z",
+  "market_view": "Normal regime: breadth 51.0% above SMA200, VWCE.DE +2.31% and SXR8.DE +3.51% above SMA200 (normal in the previous screen too). Central banks are still tightening (ECB hiked to a 2.75% deposit rate last week; markets price a likely Fed hike in January), the euro is near a 21-month low, and Christmas week means thin trading. Holdings stay: MA (ret_20d +5.34 vs VWCE +0.97), OR.PA (+3.83) and AMGN (+7.92, bought yesterday) all beat VWCE and no sell rule applies. Two US picks are already held (MA, AMGN), so new buys must come from outside the US. One idea: Sanofi (SAN.PA), a second French and second healthcare pick, both within the limits. High-momentum US names (PLTR, SHOP, PANW) would need a rotation out of MA and are stretched (RSI 67-71, volatility 59-68%), so they stay on the watchlist. IPO radar: Renaissance Capital (18 Dec) sees no US pricings in Christmas week; American Barrick Gold (~USD 6bn) and SB Energy (~USD 5bn) are on file for 2027. No sizable EU IPO found, so nothing is eligible.",
+  "proposals": [
+    {
+      "action": "BUY",
+      "symbol": "SAN.PA",
+      "size_pct": 0.15,
+      "stop_loss_pct": 0.12,
+      "take_profit_pct": 0.25,
+      "confidence": 0.55,
+      "thesis": "Sanofi agreed on 24 Nov to buy Insmed for USD 41bn in cash (closing 1H27, committed financing). The market rewarded the deal (+9.8% that day), and new CEO Garijo's 9 Dec strategy narrows the focus to immunology and rare diseases. Smaller news since then: a EUR 3bn Cheplapharm agreement and a Japanese Dupixent approval (18 Dec). Screen 12-21: close 96.92, 3.85% off its 52w high, +22.9% vs SMA200, RSI 60. It beats VWCE.DE on all three windows: ret_20d +14.13 vs +0.97, ret_60d +35.00 vs -1.46, ret_120d +27.85 vs +0.90. Adds an EUR-listed name in a non-US country. FY results are on 28 Jan 2027, more than 5 days away.",
+      "risks": "Sanofi said adjusted profit may fall in 2027 because of the Insmed deal, so the FY guide on 28 Jan could disappoint. There is also deal or regulatory risk, a reversal after a +35% 60-day run, and a second healthcare pick next to AMGN. Volatility is 40.9% (weekly move ~5.7%), hence the 12% close-based stop.",
+      "sources": [
+        "https://mfn.se/one/a/sanofi/press-release-sanofi-to-acquire-insmed-in-strategic-step-that-strengthens-long-term-future-a22f3b36",
+        "https://www.ideal-investisseur.fr/en/stock-news/sanofi-shares-fall-back-below-eur98-but-retain-over-31-gain-over-three-months/31878.html",
+        "https://news.bgov.com/pharma-and-life-sciences/sanofis-garijo-will-narrow-drugmakers-focus-to-lift-innovation",
+        "https://www.sanofi.com/en/investors/financial-results-and-events/financial-results/q4-results-2026"
+      ]
+    }
+  ],
+  "watchlist": ["PLTR", "SHOP", "TMO", "SAP.DE", "V", "RACE.MI", "DIS", "OPTIMA.AT"]
+}
