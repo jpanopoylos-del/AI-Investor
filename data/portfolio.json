@@ -1,5 +1,5 @@
 {
-  "cash_eur": 605.5720171621992,
+  "cash_eur": 445.15705086600383,
   "start_date": "2026-11-23",
   "last_run_date": "2026-12-21",
   "positions": {
@@ -20,10 +20,10 @@
     "VWCE.DE": {
       "symbol": "VWCE.DE",
       "currency": "EUR",
-      "qty": 46.7656273192443,
+      "qty": 34.544237846096046,
       "entry_price": 164.8340859207071,
       "entry_date": "2026-12-16",
-      "cost_eur": 7711.306488681292,
+      "cost_eur": 5696.089643590283,
       "stop_price": 0.0,
       "target_price": 0.0,
       "thesis": "Cash parking: spare cash held in the benchmark ETF, managed automatically by the engine.",
@@ -57,6 +57,20 @@
       "thesis": "Brokers are raising targets: UBS lifted its target to USD 550 (Buy) on 18 Dec and Wells Fargo upgraded to Overweight on 2 Dec (it sees ~8% annual revenue growth to 2031). The Q3 beat (EPS 6.45 vs 5.79) and a positive Phase 3 result for dazodalibep in Sjogren's are further support, and MariTide Phase 3 data in 1H27 is the next catalyst. Screen 12-18: close 475.54, 2% off its 52w high, +21% vs SMA200, RSI 55.7, volatility 30%. Relative strength vs VWCE.DE: ret_20d +8.37 vs +0.97, ret_60d +17.12 vs",
       "last_price": 470.1300048828125,
       "trail_pct": 0.08,
+      "exit_pending": ""
+    },
+    "SAN.PA": {
+      "symbol": "SAN.PA",
+      "currency": "EUR",
+      "qty": 22.371949966043427,
+      "entry_price": 99.48999786376953,
+      "entry_date": "2026-12-22",
+      "cost_eur": 2226.7852543300196,
+      "stop_price": 87.55119812011719,
+      "target_price": 124.36249732971191,
+      "thesis": "Sanofi agreed on 24 Nov to buy Insmed for USD 41bn in cash (closing 1H27, committed financing). The market rewarded the deal (+9.8% that day), and new CEO Garijo's 9 Dec strategy narrows the focus to immunology and rare diseases. Smaller news since then: a EUR 3bn Cheplapharm agreement and a Japanese Dupixent approval (18 Dec). Screen 12-21: close 96.92, 3.85% off its 52w high, +22.9% vs SMA200, RSI 60. It beats VWCE.DE on all three windows: ret_20d +14.13 vs +0.97, ret_60d +35.00 vs -1.46, ret_",
+      "last_price": 99.48999786376953,
+      "trail_pct": 0.12,
       "exit_pending": ""
     }
   },

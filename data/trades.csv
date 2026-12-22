@@ -36,3 +36,5 @@ date,symbol,side,qty,price,currency,fx_usd_per_eur,value_eur,fee_eur,pnl_eur,cas
 2026-12-18,VWCE.DE,BUY,5.710136,169.28,EUR,1.06872,966.61,1.0,,2218.17,cash parking
 2026-12-21,PG,SELL,3.803467,174.05,USD,1.06975,618.83,2.55,13.78,2834.45,AI exit: Rotation under the concentration limit adopted 21 Dec 2026 (at most 2 US picks):
 2026-12-21,AMGN,BUY,5.050406,470.72,USD,1.06975,2222.33,6.56,,605.57,AI proposal
+2026-12-22,VWCE.DE,SELL,12.221389,169.16,EUR,1.07112,2067.37,1.0,51.15,2671.94,cash parking: funds new buys
+2026-12-22,SAN.PA,BUY,22.37195,99.49,EUR,1.07112,2225.79,1.0,,445.16,AI proposal

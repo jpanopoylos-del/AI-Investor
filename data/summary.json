@@ -1,17 +1,17 @@
 {
   "as_of": "2026-12-21",
   "start_date": "2026-11-23",
-  "equity_eur": 14793.78,
-  "cash_eur": 605.57,
-  "free_cash_for_new_buys_eur": 8101.63,
-  "parked_eur": 7939.87,
-  "return_pct": -1.37,
+  "equity_eur": 14782.28,
+  "cash_eur": 445.16,
+  "free_cash_for_new_buys_eur": 5866.61,
+  "parked_eur": 5864.92,
+  "return_pct": -1.45,
   "starting_cash_eur": 15000,
   "benchmark": "VWCE.DE",
   "benchmark_return_pct": 3.48,
-  "drawdown_from_peak_pct": 3.46,
+  "drawdown_from_peak_pct": 3.54,
   "buying_halted": false,
-  "open_slots": 7,
+  "open_slots": 6,
   "positions": [
     {
       "symbol": "MA",
@@ -21,7 +21,7 @@
       "entry_price": 667.435,
       "last_close": 658.99,
       "pnl_pct": -1.27,
-      "value_eur": 2272.25,
+      "value_eur": 2271.28,
       "weight_pct": 15.4,
       "stop_price": 630.0099,
       "target_price": 767.5502,
@@ -31,12 +31,12 @@
       "symbol": "VWCE.DE",
       "currency": "EUR",
       "entry_date": "2026-12-16",
-      "qty": 46.765627,
+      "qty": 34.544238,
       "entry_price": 164.8341,
       "last_close": 169.78,
       "pnl_pct": 3.0,
-      "value_eur": 7939.87,
-      "weight_pct": 53.7,
+      "value_eur": 5864.92,
+      "weight_pct": 39.7,
       "stop_price": 0.0,
       "target_price": 0.0,
       "thesis": "Cash parking: spare cash held in the benchmark ETF, managed automatically by the engine.",
@@ -64,32 +64,38 @@
       "entry_price": 470.72,
       "last_close": 470.13,
       "pnl_pct": -0.13,
-      "value_eur": 2217.64,
+      "value_eur": 2216.69,
       "weight_pct": 15.0,
       "stop_price": 433.0624,
       "target_price": 555.4496,
       "thesis": "Brokers are raising targets: UBS lifted its target to USD 550 (Buy) on 18 Dec and Wells Fargo upgraded to Overweight on 2 Dec (it sees ~8% annual revenue growth to 2031). The Q3 beat (EPS 6.45 vs 5.79) and a positive Phase 3 result for dazodalibep in Sjogren's are further support, and MariTide Phase 3 data in 1H27 is the next catalyst. Screen 12-18: close 475.54, 2% off its 52w high, +21% vs SMA200, RSI 55.7, volatility 30%. Relative strength vs VWCE.DE: ret_20d +8.37 vs +0.97, ret_60d +17.12 vs"
+    },
+    {
+      "symbol": "SAN.PA",
+      "currency": "EUR",
+      "entry_date": "2026-12-22",
+      "qty": 22.37195,
+      "entry_price": 99.49,
+      "last_close": 99.49,
+      "pnl_pct": 0.0,
+      "value_eur": 2225.79,
+      "weight_pct": 15.1,
+      "stop_price": 87.5512,
+      "target_price": 124.3625,
+      "thesis": "Sanofi agreed on 24 Nov to buy Insmed for USD 41bn in cash (closing 1H27, committed financing). The market rewarded the deal (+9.8% that day), and new CEO Garijo's 9 Dec strategy narrows the focus to immunology and rare diseases. Smaller news since then: a EUR 3bn Cheplapharm agreement and a Japanese Dupixent approval (18 Dec). Screen 12-21: close 96.92, 3.85% off its 52w high, +22.9% vs SMA200, RSI 60. It beats VWCE.DE on all three windows: ret_20d +14.13 vs +0.97, ret_60d +35.00 vs -1.46, ret_"
     }
   ],
   "todays_decisions": [
     {
-      "run_date": "2026-12-21",
-      "proposal_date": "2026-12-21",
-      "action": "SELL",
-      "symbol": "PG",
-      "status": "FILLED",
-      "reason": "sold at open 174.05",
-      "thesis": "Rotation under the concentration limit adopted 21 Dec 2026 (at most 2 US picks): buying AMGN would make a third US pick next to MA and PG. Rotation test: AMGN ret_120d +31.32 vs PG +18.85 (+12.5 pts, \u226510). PG is the weakest US holding: a low-volatility staple (12.4% vol) with P&L +0.6% since 25 Nov "
-    },
-    {
-      "run_date": "2026-12-21",
-      "proposal_date": "2026-12-21",
+      "run_date": "2026-12-22",
+      "proposal_date": "2026-12-22",
       "action": "BUY",
-      "symbol": "AMGN",
+      "symbol": "SAN.PA",
       "status": "FILLED",
-      "reason": "bought \u20ac2222 at open 470.72, stop -8%, target +18%",
-      "thesis": "Brokers are raising targets: UBS lifted its target to USD 550 (Buy) on 18 Dec and Wells Fargo upgraded to Overweight on 2 Dec (it sees ~8% annual revenue growth to 2031). The Q3 beat (EPS 6.45 vs 5.79) and a positive Phase 3 result for dazodalibep in Sjogren's are further support, and MariTide Phase"
+      "reason": "bought \u20ac2226 at open 99.49, stop -12%, target +25%",
+      "thesis": "Sanofi agreed on 24 Nov to buy Insmed for USD 41bn in cash (closing 1H27, committed financing). The market rewarded the deal (+9.8% that day), and new CEO Garijo's 9 Dec strategy narrows the focus to immunology and rare diseases. Smaller news since then: a EUR 3bn Cheplapharm agreement and a Japanes"
     }
   ],
-  "discovery_notes": []
+  "discovery_notes": [],
+  "live_update": "2026-12-22 (fills at today's open recorded intraday; closing prices after the nightly run)"
 }
