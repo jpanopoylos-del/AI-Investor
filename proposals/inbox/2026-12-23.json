@@ -1,0 +1,22 @@
+{
+  "created_at": "2026-12-23T05:10:14Z",
+  "market_view": "Normal regime: breadth 51.7% above SMA200, VWCE.DE +2.31% and SXR8.DE +3.51% above SMA200 (normal in the previous screen too). It is a thin Christmas week after a Santa rally; the Fed and ECB are still hawkish and the euro is near a 21-month low. All four picks stay: MA (ret_20d +5.34), AMGN (+7.92), OR.PA (+2.85) and SAN.PA (+14.50) beat VWCE.DE (+0.97), and no sell rule applies (only MA has been held 10+ sessions). The concentration limits bind on the US (MA, AMGN), France (OR.PA, SAN.PA) and healthcare (AMGN, SAN.PA), so one idea comes from Germany/tech: SAP.DE. HELLENiQ Energy (ELPE.AT) has the best ret_120d (+56.2) but its 20-day average traded value (EUR 4.5m) is below the EUR 5m minimum, and 20/60-day momentum has stalled as refining margins are seen easing in Q4, so it goes on the watchlist. IPO radar: Renaissance Capital (18 Dec) sees no US IPOs in Christmas week, with American Barrick Gold (~USD 6bn) and SB Energy (~USD 5bn) on file for 2027 and no dates yet. No sizable EU IPO found, so nothing is eligible.",
+  "proposals": [
+    {
+      "action": "BUY",
+      "symbol": "SAP.DE",
+      "size_pct": 0.15,
+      "stop_loss_pct": 0.09,
+      "take_profit_pct": 0.20,
+      "confidence": 0.55,
+      "thesis": "Brokers see an AI-agent-driven turnaround in 2027. Jefferies reiterated Buy with a EUR 260 target on 22 Dec, ODDO BHF raised its target to EUR 250 (Outperform) on 19 Dec, and JPMorgan keeps Overweight at EUR 275. The buyback continues (~12.2m shares bought so far). The stock is up ~49% from its July low and bounced from its 11 Dec low. Screen 12-22: close 190.16, +12.4% vs SMA200, RSI 49.5, volatility 28.6%. It beats VWCE.DE on all three windows: ret_20d +2.05 vs +0.97, ret_60d +3.34 vs -1.46, ret_120d +35.77 vs +0.90. It adds a German tech name we don't hold. Q4 results are expected around 28 Jan 2027 (not yet confirmed).",
+      "risks": "The stock is 11.9% below its 52w high and 4.4% below its SMA50 after a ~15% slide into 11 Dec, so the rebound could fail. Software multiples are pressured by fears of AI disruption, and the 2027 guide in late January could disappoint. There is also an actively exploited NetWeaver vulnerability (CISA listing) as headline risk. The 9% close-based stop is ~2.2x the ~4% weekly move.",
+      "sources": [
+        "https://aktiencheck.de/en/artikel/sap-aktie-prognose-2027-22-12-2026",
+        "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/sap-advances-2-3-prozent-as-oddo-bhf-lifts-target-to-250-and-buyback-nears-12-2-million-shares/70690844",
+        "https://tradingeconomics.com/sap:gr/news/609050"
+      ]
+    }
+  ],
+  "watchlist": ["ELPE.AT", "PLTR", "SHOP", "TMO", "V", "RACE.MI", "DIS", "OPTIMA.AT"]
+}
