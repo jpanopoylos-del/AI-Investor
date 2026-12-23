@@ -1,17 +1,17 @@
 {
   "as_of": "2026-12-22",
   "start_date": "2026-11-23",
-  "equity_eur": 14770.93,
-  "cash_eur": 445.16,
-  "free_cash_for_new_buys_eur": 5846.91,
-  "parked_eur": 5844.88,
-  "return_pct": -1.53,
+  "equity_eur": 14802.62,
+  "cash_eur": 445.55,
+  "free_cash_for_new_buys_eur": 3633.49,
+  "parked_eur": 3632.02,
+  "return_pct": -1.32,
   "starting_cash_eur": 15000,
   "benchmark": "VWCE.DE",
   "benchmark_return_pct": 3.13,
-  "drawdown_from_peak_pct": 3.61,
+  "drawdown_from_peak_pct": 3.41,
   "buying_halted": false,
-  "open_slots": 6,
+  "open_slots": 5,
   "positions": [
     {
       "symbol": "MA",
@@ -21,8 +21,8 @@
       "entry_price": 667.435,
       "last_close": 669.85,
       "pnl_pct": 0.36,
-      "value_eur": 2309.7,
-      "weight_pct": 15.6,
+      "value_eur": 2318.11,
+      "weight_pct": 15.7,
       "stop_price": 630.0099,
       "target_price": 767.5502,
       "thesis": "Q3 beat on 29 Oct (net revenue +14% to USD 9.8bn, adj. EPS 5.31 vs 5.17) and a political overhang eased when a co-author of the Credit Card Competition Act lost his seat (3 Nov). Screen 11-27: close 666.96, 0.85% off its 52w high, +22% vs SMA200, +8.7% vs SMA50, +37% 120d, RSI 63, volatility 28%. Adds US payments/consumer-spending exposure we don't hold; next results expected late January."
@@ -31,12 +31,12 @@
       "symbol": "VWCE.DE",
       "currency": "EUR",
       "entry_date": "2026-12-16",
-      "qty": 34.544238,
+      "qty": 21.465824,
       "entry_price": 164.8341,
       "last_close": 169.2,
       "pnl_pct": 2.65,
-      "value_eur": 5844.88,
-      "weight_pct": 39.6,
+      "value_eur": 3632.02,
+      "weight_pct": 24.5,
       "stop_price": 0.0,
       "target_price": 0.0,
       "thesis": "Cash parking: spare cash held in the benchmark ETF, managed automatically by the engine.",
@@ -64,7 +64,7 @@
       "entry_price": 470.72,
       "last_close": 467.05,
       "pnl_pct": -0.78,
-      "value_eur": 2203.11,
+      "value_eur": 2211.13,
       "weight_pct": 14.9,
       "stop_price": 433.0624,
       "target_price": 555.4496,
@@ -79,22 +79,37 @@
       "last_close": 98.89,
       "pnl_pct": -0.6,
       "value_eur": 2212.36,
-      "weight_pct": 15.0,
+      "weight_pct": 14.9,
       "stop_price": 87.5512,
       "target_price": 124.3625,
       "thesis": "Sanofi agreed on 24 Nov to buy Insmed for USD 41bn in cash (closing 1H27, committed financing). The market rewarded the deal (+9.8% that day), and new CEO Garijo's 9 Dec strategy narrows the focus to immunology and rare diseases. Smaller news since then: a EUR 3bn Cheplapharm agreement and a Japanese Dupixent approval (18 Dec). Screen 12-21: close 96.92, 3.85% off its 52w high, +22.9% vs SMA200, RSI 60. It beats VWCE.DE on all three windows: ret_20d +14.13 vs +0.97, ret_60d +35.00 vs -1.46, ret_"
+    },
+    {
+      "symbol": "SAP.DE",
+      "currency": "EUR",
+      "entry_date": "2026-12-23",
+      "qty": 11.750924,
+      "entry_price": 189.58,
+      "last_close": 189.58,
+      "pnl_pct": 0.0,
+      "value_eur": 2227.74,
+      "weight_pct": 15.0,
+      "stop_price": 172.5178,
+      "target_price": 227.496,
+      "thesis": "Brokers see an AI-agent-driven turnaround in 2027. Jefferies reiterated Buy with a EUR 260 target on 22 Dec, ODDO BHF raised its target to EUR 250 (Outperform) on 19 Dec, and JPMorgan keeps Overweight at EUR 275. The buyback continues (~12.2m shares bought so far). The stock is up ~49% from its July low and bounced from its 11 Dec low. Screen 12-22: close 190.16, +12.4% vs SMA200, RSI 49.5, volatility 28.6%. It beats VWCE.DE on all three windows: ret_20d +2.05 vs +0.97, ret_60d +3.34 vs -1.46, r"
     }
   ],
   "todays_decisions": [
     {
-      "run_date": "2026-12-22",
-      "proposal_date": "2026-12-22",
+      "run_date": "2026-12-23",
+      "proposal_date": "2026-12-23",
       "action": "BUY",
-      "symbol": "SAN.PA",
+      "symbol": "SAP.DE",
       "status": "FILLED",
-      "reason": "bought \u20ac2226 at open 99.49, stop -12%, target +25%",
-      "thesis": "Sanofi agreed on 24 Nov to buy Insmed for USD 41bn in cash (closing 1H27, committed financing). The market rewarded the deal (+9.8% that day), and new CEO Garijo's 9 Dec strategy narrows the focus to immunology and rare diseases. Smaller news since then: a EUR 3bn Cheplapharm agreement and a Japanes"
+      "reason": "bought \u20ac2228 at open 189.58, stop -9%, target +20%",
+      "thesis": "Brokers see an AI-agent-driven turnaround in 2027. Jefferies reiterated Buy with a EUR 260 target on 22 Dec, ODDO BHF raised its target to EUR 250 (Outperform) on 19 Dec, and JPMorgan keeps Overweight at EUR 275. The buyback continues (~12.2m shares bought so far). The stock is up ~49% from its July"
     }
   ],
-  "discovery_notes": []
+  "discovery_notes": [],
+  "live_update": "2026-12-23 (fills at today's open recorded intraday; closing prices after the nightly run)"
 }

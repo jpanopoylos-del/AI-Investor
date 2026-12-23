@@ -38,3 +38,5 @@ date,symbol,side,qty,price,currency,fx_usd_per_eur,value_eur,fee_eur,pnl_eur,cas
 2026-12-21,AMGN,BUY,5.050406,470.72,USD,1.06975,2222.33,6.56,,605.57,AI proposal
 2026-12-22,VWCE.DE,SELL,12.221389,169.16,EUR,1.07112,2067.37,1.0,51.15,2671.94,cash parking: funds new buys
 2026-12-22,SAN.PA,BUY,22.37195,99.49,EUR,1.07112,2225.79,1.0,,445.16,AI proposal
+2026-12-23,VWCE.DE,SELL,13.078414,170.52,EUR,1.06678,2230.13,1.0,72.6,2674.29,cash parking: funds new buys
+2026-12-23,SAP.DE,BUY,11.750924,189.58,EUR,1.06678,2227.74,1.0,,445.55,AI proposal

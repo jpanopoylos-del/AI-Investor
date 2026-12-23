@@ -1,5 +1,5 @@
 {
-  "cash_eur": 445.15705086600383,
+  "cash_eur": 445.54803753200986,
   "start_date": "2026-11-23",
   "last_run_date": "2026-12-22",
   "positions": {
@@ -20,10 +20,10 @@
     "VWCE.DE": {
       "symbol": "VWCE.DE",
       "currency": "EUR",
-      "qty": 34.544237846096046,
+      "qty": 21.465824062088046,
       "entry_price": 164.8340859207071,
       "entry_date": "2026-12-16",
-      "cost_eur": 5696.089643590283,
+      "cost_eur": 3539.555820450938,
       "stop_price": 0.0,
       "target_price": 0.0,
       "thesis": "Cash parking: spare cash held in the benchmark ETF, managed automatically by the engine.",
@@ -71,6 +71,20 @@
       "thesis": "Sanofi agreed on 24 Nov to buy Insmed for USD 41bn in cash (closing 1H27, committed financing). The market rewarded the deal (+9.8% that day), and new CEO Garijo's 9 Dec strategy narrows the focus to immunology and rare diseases. Smaller news since then: a EUR 3bn Cheplapharm agreement and a Japanese Dupixent approval (18 Dec). Screen 12-21: close 96.92, 3.85% off its 52w high, +22.9% vs SMA200, RSI 60. It beats VWCE.DE on all three windows: ret_20d +14.13 vs +0.97, ret_60d +35.00 vs -1.46, ret_",
       "last_price": 98.88999938964844,
       "trail_pct": 0.12,
+      "exit_pending": ""
+    },
+    "SAP.DE": {
+      "symbol": "SAP.DE",
+      "currency": "EUR",
+      "qty": 11.750923969529833,
+      "entry_price": 189.5800018310547,
+      "entry_date": "2026-12-23",
+      "cost_eur": 2228.74018766005,
+      "stop_price": 172.51780166625977,
+      "target_price": 227.49600219726562,
+      "thesis": "Brokers see an AI-agent-driven turnaround in 2027. Jefferies reiterated Buy with a EUR 260 target on 22 Dec, ODDO BHF raised its target to EUR 250 (Outperform) on 19 Dec, and JPMorgan keeps Overweight at EUR 275. The buyback continues (~12.2m shares bought so far). The stock is up ~49% from its July low and bounced from its 11 Dec low. Screen 12-22: close 190.16, +12.4% vs SMA200, RSI 49.5, volatility 28.6%. It beats VWCE.DE on all three windows: ret_20d +2.05 vs +0.97, ret_60d +3.34 vs -1.46, r",
+      "last_price": 189.5800018310547,
+      "trail_pct": 0.09,
       "exit_pending": ""
     }
   },
