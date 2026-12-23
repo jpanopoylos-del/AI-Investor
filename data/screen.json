@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-21",
+ "as_of": "2026-12-22",
  "count": 145,
  "market": {
   "pct_above_sma200": 51.7,
@@ -35,9 +35,9 @@
    "vs_sma200": 59.76,
    "rsi14": 70.9,
    "from_52w_high": 0.0,
-   "vol_ratio": 1.09,
+   "vol_ratio": 1.1,
    "volatility": 68.0,
-   "avg_daily_value": 3798901483,
+   "avg_daily_value": 3799947194,
    "score": 0.983
   },
   {
@@ -107,9 +107,9 @@
    "vs_sma200": 30.95,
    "rsi14": 68.8,
    "from_52w_high": -0.96,
-   "vol_ratio": 1.0,
+   "vol_ratio": 1.01,
    "volatility": 59.1,
-   "avg_daily_value": 3710225228,
+   "avg_daily_value": 3713216956,
    "score": 0.93
   },
   {
@@ -125,9 +125,9 @@
    "vs_sma200": 32.24,
    "rsi14": 69.7,
    "from_52w_high": 0.0,
-   "vol_ratio": 1.21,
+   "vol_ratio": 1.22,
    "volatility": 62.3,
-   "avg_daily_value": 1578399521,
+   "avg_daily_value": 1580466324,
    "score": 0.921
   },
   {
@@ -145,7 +145,7 @@
    "from_52w_high": 0.0,
    "vol_ratio": 1.84,
    "volatility": 46.5,
-   "avg_daily_value": 3510008993,
+   "avg_daily_value": 3516289433,
    "score": 0.909
   },
   {
@@ -251,9 +251,9 @@
    "vs_sma200": 14.17,
    "rsi14": 54.8,
    "from_52w_high": -2.27,
-   "vol_ratio": 1.28,
+   "vol_ratio": 1.29,
    "volatility": 12.4,
-   "avg_daily_value": 1648329323,
+   "avg_daily_value": 1649846194,
    "score": 0.837
   },
   {
@@ -289,7 +289,7 @@
    "from_52w_high": -16.98,
    "vol_ratio": 1.57,
    "volatility": 59.7,
-   "avg_daily_value": 12513454356,
+   "avg_daily_value": 12514731685,
    "score": 0.834
   }
  ],
@@ -379,9 +379,9 @@
    "vs_sma200": 8.55,
    "rsi14": 39.9,
    "from_52w_high": -6.74,
-   "vol_ratio": 1.12,
+   "vol_ratio": 1.13,
    "volatility": 15.0,
-   "avg_daily_value": 1963115036,
+   "avg_daily_value": 1972154591,
    "score": 0.634
   }
  ],
@@ -545,7 +545,7 @@
    "from_52w_high": 0.0,
    "vol_ratio": 1.84,
    "volatility": 46.5,
-   "avg_daily_value": 3510008993,
+   "avg_daily_value": 3516289433,
    "score": 0.909
   },
   {
@@ -581,9 +581,9 @@
    "vs_sma200": 59.76,
    "rsi14": 70.9,
    "from_52w_high": 0.0,
-   "vol_ratio": 1.09,
+   "vol_ratio": 1.1,
    "volatility": 68.0,
-   "avg_daily_value": 3798901483,
+   "avg_daily_value": 3799947194,
    "score": 0.983
   },
   {
@@ -653,9 +653,9 @@
    "vs_sma200": 30.95,
    "rsi14": 68.8,
    "from_52w_high": -0.96,
-   "vol_ratio": 1.0,
+   "vol_ratio": 1.01,
    "volatility": 59.1,
-   "avg_daily_value": 3710225228,
+   "avg_daily_value": 3713216956,
    "score": 0.93
   },
   {
@@ -671,9 +671,9 @@
    "vs_sma200": 32.24,
    "rsi14": 69.7,
    "from_52w_high": 0.0,
-   "vol_ratio": 1.21,
+   "vol_ratio": 1.22,
    "volatility": 62.3,
-   "avg_daily_value": 1578399521,
+   "avg_daily_value": 1580466324,
    "score": 0.921
   },
   {
@@ -691,7 +691,7 @@
    "from_52w_high": 0.0,
    "vol_ratio": 1.84,
    "volatility": 46.5,
-   "avg_daily_value": 3510008993,
+   "avg_daily_value": 3516289433,
    "score": 0.909
   },
   {
@@ -797,9 +797,9 @@
    "vs_sma200": 14.17,
    "rsi14": 54.8,
    "from_52w_high": -2.27,
-   "vol_ratio": 1.28,
+   "vol_ratio": 1.29,
    "volatility": 12.4,
-   "avg_daily_value": 1648329323,
+   "avg_daily_value": 1649846194,
    "score": 0.837
   },
   {
@@ -835,7 +835,7 @@
    "from_52w_high": -16.98,
    "vol_ratio": 1.57,
    "volatility": 59.7,
-   "avg_daily_value": 12513454356,
+   "avg_daily_value": 12514731685,
    "score": 0.834
   },
   {
@@ -871,7 +871,7 @@
    "from_52w_high": -8.15,
    "vol_ratio": 1.11,
    "volatility": 83.9,
-   "avg_daily_value": 3347680622,
+   "avg_daily_value": 3347888080,
    "score": 0.804
   },
   {
@@ -943,7 +943,7 @@
    "from_52w_high": -5.07,
    "vol_ratio": 1.16,
    "volatility": 32.5,
-   "avg_daily_value": 11227594393,
+   "avg_daily_value": 11236125169,
    "score": 0.772
   },
   {
@@ -979,7 +979,7 @@
    "from_52w_high": -8.91,
    "vol_ratio": 1.07,
    "volatility": 20.8,
-   "avg_daily_value": 837553934,
+   "avg_daily_value": 837673072,
    "score": 0.76
   },
   {
@@ -1105,7 +1105,7 @@
    "from_52w_high": -7.09,
    "vol_ratio": 0.79,
    "volatility": 43.9,
-   "avg_daily_value": 10010193788,
+   "avg_daily_value": 10010890990,
    "score": 0.726
   },
   {
@@ -1123,7 +1123,7 @@
    "from_52w_high": -11.74,
    "vol_ratio": 1.28,
    "volatility": 31.9,
-   "avg_daily_value": 644725810,
+   "avg_daily_value": 645118426,
    "score": 0.72
   },
   {
@@ -1249,7 +1249,7 @@
    "from_52w_high": -27.49,
    "vol_ratio": 1.21,
    "volatility": 36.0,
-   "avg_daily_value": 978584962,
+   "avg_daily_value": 978982620,
    "score": 0.706
   },
   {
@@ -1375,7 +1375,7 @@
    "from_52w_high": -4.61,
    "vol_ratio": 1.46,
    "volatility": 22.6,
-   "avg_daily_value": 16258987212,
+   "avg_daily_value": 16265596556,
    "score": 0.665
   },
   {
@@ -1463,9 +1463,9 @@
    "vs_sma200": 8.55,
    "rsi14": 39.9,
    "from_52w_high": -6.74,
-   "vol_ratio": 1.12,
+   "vol_ratio": 1.13,
    "volatility": 15.0,
-   "avg_daily_value": 1963115036,
+   "avg_daily_value": 1972154591,
    "score": 0.634
   },
   {
@@ -1537,7 +1537,7 @@
    "from_52w_high": -59.14,
    "vol_ratio": 1.54,
    "volatility": 24.0,
-   "avg_daily_value": 1135270767,
+   "avg_daily_value": 1136683528,
    "score": 0.608
   },
   {
@@ -1573,7 +1573,7 @@
    "from_52w_high": -19.89,
    "vol_ratio": 0.93,
    "volatility": 68.7,
-   "avg_daily_value": 14021974876,
+   "avg_daily_value": 14023353097,
    "score": 0.599
   },
   {
@@ -1861,7 +1861,7 @@
    "from_52w_high": -17.46,
    "vol_ratio": 1.37,
    "volatility": 38.6,
-   "avg_daily_value": 13427365810,
+   "avg_daily_value": 13428613638,
    "score": 0.513
   },
   {
@@ -2149,7 +2149,7 @@
    "from_52w_high": -51.25,
    "vol_ratio": 1.42,
    "volatility": 79.0,
-   "avg_daily_value": 4240227272,
+   "avg_daily_value": 4240910809,
    "score": 0.41
   },
   {
@@ -2185,7 +2185,7 @@
    "from_52w_high": -41.49,
    "vol_ratio": 1.27,
    "volatility": 30.3,
-   "avg_daily_value": 2553093236,
+   "avg_daily_value": 2553328487,
    "score": 0.4
   },
   {
@@ -2203,7 +2203,7 @@
    "from_52w_high": -22.25,
    "vol_ratio": 0.85,
    "volatility": 93.5,
-   "avg_daily_value": 13327600181,
+   "avg_daily_value": 13328801938,
    "score": 0.399
   },
   {
@@ -2257,7 +2257,7 @@
    "from_52w_high": -21.91,
    "vol_ratio": 1.37,
    "volatility": 26.3,
-   "avg_daily_value": 899729189,
+   "avg_daily_value": 900731117,
    "score": 0.392
   },
   {
@@ -2273,9 +2273,9 @@
    "vs_sma200": -11.96,
    "rsi14": 49.0,
    "from_52w_high": -31.15,
-   "vol_ratio": 1.25,
+   "vol_ratio": 1.27,
    "volatility": 30.6,
-   "avg_daily_value": 1068157160,
+   "avg_daily_value": 1072978254,
    "score": 0.386
   },
   {
@@ -2309,9 +2309,9 @@
    "vs_sma200": -7.0,
    "rsi14": 43.3,
    "from_52w_high": -20.08,
-   "vol_ratio": 0.94,
+   "vol_ratio": 0.95,
    "volatility": 24.7,
-   "avg_daily_value": 2376447782,
+   "avg_daily_value": 2378597703,
    "score": 0.372
   },
   {
@@ -2437,7 +2437,7 @@
    "from_52w_high": -27.93,
    "vol_ratio": 1.05,
    "volatility": 47.3,
-   "avg_daily_value": 10535998894,
+   "avg_daily_value": 10537456948,
    "score": 0.33
   },
   {
@@ -2491,7 +2491,7 @@
    "from_52w_high": -43.33,
    "vol_ratio": 1.34,
    "volatility": 37.9,
-   "avg_daily_value": 1241765153,
+   "avg_daily_value": 1242203804,
    "score": 0.312
   },
   {
@@ -2509,7 +2509,7 @@
    "from_52w_high": -26.3,
    "vol_ratio": 0.83,
    "volatility": 74.0,
-   "avg_daily_value": 5318664297,
+   "avg_daily_value": 5322661814,
    "score": 0.305
   },
   {
@@ -2579,9 +2579,9 @@
    "vs_sma200": -0.57,
    "rsi14": 54.1,
    "from_52w_high": -34.08,
-   "vol_ratio": 1.33,
+   "vol_ratio": 1.34,
    "volatility": 116.8,
-   "avg_daily_value": 30255280081,
+   "avg_daily_value": 30313096081,
    "score": 0.279
   },
   {
@@ -2689,7 +2689,7 @@
    "from_52w_high": -51.15,
    "vol_ratio": 1.56,
    "volatility": 45.7,
-   "avg_daily_value": 928674704,
+   "avg_daily_value": 928918115,
    "score": 0.265
   },
   {
@@ -2779,7 +2779,7 @@
    "from_52w_high": -31.02,
    "vol_ratio": 1.47,
    "volatility": 25.2,
-   "avg_daily_value": 1409423623,
+   "avg_daily_value": 1409510930,
    "score": 0.24
   },
   {
@@ -2851,7 +2851,7 @@
    "from_52w_high": -40.88,
    "vol_ratio": 1.25,
    "volatility": 134.1,
-   "avg_daily_value": 44569954448,
+   "avg_daily_value": 44599633511,
    "score": 0.229
   },
   {
@@ -2869,7 +2869,7 @@
    "from_52w_high": -27.63,
    "vol_ratio": 1.41,
    "volatility": 22.6,
-   "avg_daily_value": 2214928233,
+   "avg_daily_value": 2215008666,
    "score": 0.229
   },
   {
@@ -2923,7 +2923,7 @@
    "from_52w_high": -41.65,
    "vol_ratio": 1.47,
    "volatility": 38.6,
-   "avg_daily_value": 1805589990,
+   "avg_daily_value": 1805676209,
    "score": 0.204
   },
   {
@@ -2995,7 +2995,7 @@
    "from_52w_high": -56.05,
    "vol_ratio": 1.08,
    "volatility": 90.1,
-   "avg_daily_value": 2606008949,
+   "avg_daily_value": 2606178946,
    "score": 0.159
   },
   {
@@ -3013,7 +3013,7 @@
    "from_52w_high": -55.89,
    "vol_ratio": 1.14,
    "volatility": 93.1,
-   "avg_daily_value": 2604695309,
+   "avg_daily_value": 2604816677,
    "score": 0.15
   },
   {
@@ -3121,7 +3121,7 @@
    "from_52w_high": -50.56,
    "vol_ratio": 1.16,
    "volatility": 44.5,
-   "avg_daily_value": 1630857292,
+   "avg_daily_value": 1631103672,
    "score": 0.069
   },
   {
@@ -3139,7 +3139,7 @@
    "from_52w_high": -62.16,
    "vol_ratio": 1.08,
    "volatility": 87.0,
-   "avg_daily_value": 1051645940,
+   "avg_daily_value": 1051772303,
    "score": 0.062
   },
   {
