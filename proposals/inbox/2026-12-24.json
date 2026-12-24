@@ -1,0 +1,6 @@
+{
+  "created_at": "2026-12-24T05:09:58Z",
+  "market_view": "Normal regime: breadth 53.8% above SMA200 (51.7% in the previous screen), VWCE.DE +3.94% and SXR8.DE +5.54% vs SMA200; US stocks closed a four-day winning streak around 21-22 Dec on an AI-trade revival, with a hawkish Fed (January hike priced) and a weak euro as the macro backdrop. No proposals today for a mechanical reason: Xetra is closed 24-26 Dec, so the engine (keyed to the VWCE.DE Xetra session) does not run until Mon 28 Dec, when a proposal dated today would be 4 days old and expire (limit 3). Concentration limits also bind: US (MA, AMGN), France (OR.PA, SAN.PA) and healthcare (AMGN, SAN.PA) are each at 2. Best eligible candidate is RACE.MI (Italy, autos/luxury): ret_20d +6.3 vs VWCE +6.2, ret_60d +9.1 vs -0.31, ret_120d +13.1 vs +2.01, RSI 59.4, vol 25.9%, at its 52w high; the 20d margin is thin, so it goes on the watchlist for re-checking on the 28 Dec scan. High-momentum US names (PLTR, SHOP, PANW, ANET) are too volatile (49-68%) for a >=0.15 position with a <=0.12 stop and would need a US rotation. IPO radar: no sizeable listings this holiday week (Renaissance); American Barrick Gold (ABGC, ~$6bn) and SB Energy (SBE, ~$5bn) are on file for early 2027, dates not set.",
+  "proposals": [],
+  "watchlist": ["RACE.MI", "DIS", "PLTR"]
+}
