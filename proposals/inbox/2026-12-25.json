@@ -1,0 +1,23 @@
+{
+  "created_at": "2026-12-25T05:09:32Z",
+  "market_view": "Normal regime: breadth 55.2% above SMA200 (53.8% in the previous screen), VWCE.DE +4.57% and SXR8.DE +6.19% vs SMA200. The Dow and S&P 500 closed at records in the shortened 24 Dec US session (Santa rally, chip rebound); European exchanges are shut 24-26 Dec, so the engine next trades on Mon 28 Dec. A proposal dated today is 3 days old then, which is still within proposal_max_age_days (3). The updated screen now gives RACE.MI a clear relative-strength lead, so it is proposed (Italy and autos/luxury are new to the book). Concentration limits still bind for US (MA, AMGN), France (OR.PA, SAN.PA) and healthcare (AMGN, SAN.PA). No holding meets the laggard rule (MA ret_20d +3.87 vs VWCE +3.22) and no news breaks a thesis. IPO radar: holiday lull (Renaissance). Nothing sizeable lists before January; American Barrick Gold (ABGC) and SB Energy (SBE) are on file for early 2027, with no dates set.",
+  "proposals": [
+    {
+      "action": "BUY",
+      "symbol": "RACE.MI",
+      "size_pct": 0.15,
+      "stop_loss_pct": 0.09,
+      "take_profit_pct": 0.2,
+      "confidence": 0.55,
+      "thesis": "Recovery from a near-2-year low (Dec 2025) to a new 52-week high, supported by the multi-year buyback (third tranche completed, fourth announced; periodic buyback reports through December). Screen 12-24: close 385.35, +15.5% vs SMA200, RSI 60.3, vol 25.6%. It beats VWCE.DE on all three windows: ret_20d +5.37 vs +3.22, ret_60d +11.24 vs +0.73, ret_120d +17.63 vs +2.26. Adds Italy and luxury autos, which the book does not hold. FY results are expected in early February (10 Feb last year), so no earnings risk inside 5 days.",
+      "risks": "Luxury demand slowdown or a weak 2027 guide in February; a premium valuation that leaves the stock exposed in a risk-off move; US tariff headlines on EU cars. The 20-day lead over VWCE is only ~2 points.",
+      "sources": [
+        "https://finviz.com/news/434923/ferrari-nv-completamento-della-terza-tranche-e-annuncio-della-quarta-tranche-del-programma-pluriennale-di-acquisto-di-azioni-proprie",
+        "https://www.morningstar.com/news/globe-newswire/1001317450/ferrari-nv-periodic-report-on-the-buyback-program",
+        "https://finviz.com/news/270352/ferrari-to-announce-2025-full-year-and-fourth-quarter-financial-results-on-february-10",
+        "https://seekingalpha.com/news/4535076-wall-street-dow-sp500-nasdaq"
+      ]
+    }
+  ],
+  "watchlist": ["RACE.MI", "DIS", "PLTR"]
+}
