@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-25T20:38:35Z",
-  "updated_athens": "2026-12-25 22:38",
+  "updated_at": "2026-12-26T01:18:09Z",
+  "updated_athens": "2026-12-26 03:18",
   "note": "Yahoo prices, usually ~15 min delayed. For display only; the engine trades at the official open/close.",
-  "fx_usd_per_eur": 1.07158,
+  "fx_usd_per_eur": 1.07043,
   "cash_eur": 445.55,
-  "live_equity_eur": 14967.62,
-  "live_return_pct": -0.22,
+  "live_equity_eur": 14972.55,
+  "live_return_pct": -0.18,
   "benchmark": {
     "symbol": "VWCE.DE",
     "price": 170.32000732421875,
@@ -24,7 +24,7 @@
       "entry_price": 667.435,
       "entry_date": "2026-11-30",
       "pnl_pct": 2.41,
-      "value_eur": 2354.78,
+      "value_eur": 2357.31,
       "stop_price": 630.0099,
       "target_price": 767.5502,
       "to_stop_pct": -7.83,
@@ -70,7 +70,7 @@
       "entry_price": 470.72,
       "entry_date": "2026-12-21",
       "pnl_pct": 1.22,
-      "value_eur": 2245.48,
+      "value_eur": 2247.89,
       "stop_price": 435.9604,
       "target_price": 555.4496,
       "to_stop_pct": -8.5,
@@ -115,7 +115,7 @@
       "price": 384.75,
       "time_athens": "2026-12-23 18:25",
       "live": false,
-      "market_open": true,
+      "market_open": false,
       "stop_if_filled_now": 350.1225,
       "target_if_filled_now": 461.7
     }
