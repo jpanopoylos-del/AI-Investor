@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-28T17:55:45Z",
-  "updated_athens": "2026-12-28 19:55",
+  "updated_at": "2026-12-28T23:56:53Z",
+  "updated_athens": "2026-12-29 01:56",
   "note": "Yahoo prices, usually ~15 min delayed. For display only; the engine trades at the official open/close.",
-  "fx_usd_per_eur": 1.06712,
+  "fx_usd_per_eur": 1.06746,
   "cash_eur": 449.86,
-  "live_equity_eur": 15066.09,
-  "live_return_pct": 0.44,
+  "live_equity_eur": 15046.84,
+  "live_return_pct": 0.31,
   "benchmark": {
     "symbol": "VWCE.DE",
     "price": 171.47999572753906,
@@ -18,17 +18,17 @@
     {
       "symbol": "MA",
       "currency": "USD",
-      "price": 684.44,
-      "time_athens": "2026-12-28 19:55",
+      "price": 682.05,
+      "time_athens": "2026-12-28 22:55",
       "live": true,
       "entry_price": 667.435,
       "entry_date": "2026-11-30",
-      "pnl_pct": 2.55,
-      "value_eur": 2367.84,
-      "stop_price": 630.0099,
+      "pnl_pct": 2.19,
+      "value_eur": 2358.82,
+      "stop_price": 634.2693,
       "target_price": 767.5502,
-      "to_stop_pct": -7.95,
-      "to_target_pct": 12.14
+      "to_stop_pct": -7.01,
+      "to_target_pct": 12.54
     },
     {
       "symbol": "VWCE.DE",
@@ -56,25 +56,25 @@
       "entry_date": "2026-12-18",
       "pnl_pct": 1.41,
       "value_eur": 1778.15,
-      "stop_price": 432.4875,
+      "stop_price": 433.01,
       "target_price": 498.8895,
-      "to_stop_pct": -5.11,
+      "to_stop_pct": -5.0,
       "to_target_pct": 9.45
     },
     {
       "symbol": "AMGN",
       "currency": "USD",
-      "price": 476.88,
-      "time_athens": "2026-12-28 19:55",
+      "price": 474.87,
+      "time_athens": "2026-12-28 22:55",
       "live": true,
       "entry_price": 470.72,
       "entry_date": "2026-12-21",
-      "pnl_pct": 1.31,
-      "value_eur": 2256.95,
-      "stop_price": 435.9604,
+      "pnl_pct": 0.88,
+      "value_eur": 2246.71,
+      "stop_price": 436.8436,
       "target_price": 555.4496,
-      "to_stop_pct": -8.58,
-      "to_target_pct": 16.48
+      "to_stop_pct": -8.01,
+      "to_target_pct": 16.97
     },
     {
       "symbol": "SAN.PA",
@@ -86,9 +86,9 @@
       "entry_date": "2026-12-22",
       "pnl_pct": 1.46,
       "value_eur": 2258.22,
-      "stop_price": 88.5456,
+      "stop_price": 88.8272,
       "target_price": 124.3625,
-      "to_stop_pct": -12.28,
+      "to_stop_pct": -12.0,
       "to_target_pct": 23.2
     },
     {
@@ -101,9 +101,9 @@
       "entry_date": "2026-12-23",
       "pnl_pct": 1.0,
       "value_eur": 2250.07,
-      "stop_price": 172.8272,
+      "stop_price": 174.3924,
       "target_price": 227.496,
-      "to_stop_pct": -9.74,
+      "to_stop_pct": -8.92,
       "to_target_pct": 18.81
     },
     {
@@ -116,9 +116,9 @@
       "entry_date": "2026-12-28",
       "pnl_pct": 1.27,
       "value_eur": 2277.81,
-      "stop_price": 348.075,
+      "stop_price": 352.4885,
       "target_price": 459.0,
-      "to_stop_pct": -10.14,
+      "to_stop_pct": -9.0,
       "to_target_pct": 18.5
     }
   ],
