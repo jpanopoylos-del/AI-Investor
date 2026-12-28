@@ -1,17 +1,17 @@
 {
   "as_of": "2026-12-23",
   "start_date": "2026-11-23",
-  "equity_eur": 14918.69,
-  "cash_eur": 445.55,
-  "free_cash_for_new_buys_eur": 3654.05,
-  "parked_eur": 3656.06,
-  "return_pct": -0.54,
+  "equity_eur": 14947.34,
+  "cash_eur": 449.86,
+  "free_cash_for_new_buys_eur": 1418.98,
+  "parked_eur": 1417.54,
+  "return_pct": -0.35,
   "starting_cash_eur": 15000,
   "benchmark": "VWCE.DE",
   "benchmark_return_pct": 3.81,
-  "drawdown_from_peak_pct": 2.65,
+  "drawdown_from_peak_pct": 2.46,
   "buying_halted": false,
-  "open_slots": 5,
+  "open_slots": 4,
   "positions": [
     {
       "symbol": "MA",
@@ -21,7 +21,7 @@
       "entry_price": 667.435,
       "last_close": 673.255,
       "pnl_pct": 0.87,
-      "value_eur": 2322.24,
+      "value_eur": 2329.15,
       "weight_pct": 15.6,
       "stop_price": 630.0099,
       "target_price": 767.5502,
@@ -31,12 +31,12 @@
       "symbol": "VWCE.DE",
       "currency": "EUR",
       "entry_date": "2026-12-16",
-      "qty": 21.465824,
+      "qty": 8.32282,
       "entry_price": 164.8341,
       "last_close": 170.32,
       "pnl_pct": 3.33,
-      "value_eur": 3656.06,
-      "weight_pct": 24.5,
+      "value_eur": 1417.54,
+      "weight_pct": 9.5,
       "stop_price": 0.0,
       "target_price": 0.0,
       "thesis": "Cash parking: spare cash held in the benchmark ETF, managed automatically by the engine.",
@@ -64,7 +64,7 @@
       "entry_price": 470.72,
       "last_close": 473.87,
       "pnl_pct": 0.67,
-      "value_eur": 2236.05,
+      "value_eur": 2242.7,
       "weight_pct": 15.0,
       "stop_price": 435.9604,
       "target_price": 555.4496,
@@ -93,22 +93,46 @@
       "last_close": 189.92,
       "pnl_pct": 0.18,
       "value_eur": 2231.74,
-      "weight_pct": 15.0,
+      "weight_pct": 14.9,
       "stop_price": 172.8272,
       "target_price": 227.496,
       "thesis": "Brokers see an AI-agent-driven turnaround in 2027. Jefferies reiterated Buy with a EUR 260 target on 22 Dec, ODDO BHF raised its target to EUR 250 (Outperform) on 19 Dec, and JPMorgan keeps Overweight at EUR 275. The buyback continues (~12.2m shares bought so far). The stock is up ~49% from its July low and bounced from its 11 Dec low. Screen 12-22: close 190.16, +12.4% vs SMA200, RSI 49.5, volatility 28.6%. It beats VWCE.DE on all three windows: ret_20d +2.05 vs +0.97, ret_60d +3.34 vs -1.46, r"
+    },
+    {
+      "symbol": "RACE.MI",
+      "currency": "EUR",
+      "entry_date": "2026-12-28",
+      "qty": 5.880502,
+      "entry_price": 382.5,
+      "last_close": 382.5,
+      "pnl_pct": 0.0,
+      "value_eur": 2249.29,
+      "weight_pct": 15.0,
+      "stop_price": 348.075,
+      "target_price": 459.0,
+      "thesis": "Recovery from a near-2-year low (Dec 2025) to a new 52-week high, supported by the multi-year buyback (third tranche completed, fourth announced; periodic buyback reports through December). Screen 12-24: close 385.35, +15.5% vs SMA200, RSI 60.3, vol 25.6%. It beats VWCE.DE on all three windows: ret_20d +5.37 vs +3.22, ret_60d +11.24 vs +0.73, ret_120d +17.63 vs +2.26. Adds Italy and luxury autos, which the book does not hold. FY results are expected in early February (10 Feb last year), so no ea"
     }
   ],
   "todays_decisions": [
     {
-      "run_date": "2026-12-23",
-      "proposal_date": "2026-12-23",
+      "run_date": "2026-12-28",
+      "proposal_date": "2026-12-25",
       "action": "BUY",
-      "symbol": "SAP.DE",
+      "symbol": "RACE.MI",
       "status": "FILLED",
-      "reason": "bought \u20ac2228 at open 189.58, stop -9%, target +20%",
-      "thesis": "Brokers see an AI-agent-driven turnaround in 2027. Jefferies reiterated Buy with a EUR 260 target on 22 Dec, ODDO BHF raised its target to EUR 250 (Outperform) on 19 Dec, and JPMorgan keeps Overweight at EUR 275. The buyback continues (~12.2m shares bought so far). The stock is up ~49% from its July"
+      "reason": "bought \u20ac2249 at open 382.50, stop -9%, target +20%",
+      "thesis": "Recovery from a near-2-year low (Dec 2025) to a new 52-week high, supported by the multi-year buyback (third tranche completed, fourth announced; periodic buyback reports through December). Screen 12-24: close 385.35, +15.5% vs SMA200, RSI 60.3, vol 25.6%. It beats VWCE.DE on all three windows: ret_"
+    },
+    {
+      "run_date": "2026-12-28",
+      "proposal_date": "2026-12-28",
+      "action": "BUY",
+      "symbol": "RACE.MI",
+      "status": "REJECTED",
+      "reason": "already held",
+      "thesis": "Repeat of the 25 Dec proposal (the engine ignores it if the earlier one fills). Recovery from a near-2-year low (Dec 2025) to a new 52-week high, supported by the multi-year buyback (third tranche completed, fourth announced). Screen 12-25: close 385.35, +15.5% vs SMA200, RSI 60.3, vol 25.6%. It bea"
     }
   ],
-  "discovery_notes": []
+  "discovery_notes": [],
+  "live_update": "2026-12-28 (fills at today's open recorded intraday; closing prices after the nightly run)"
 }

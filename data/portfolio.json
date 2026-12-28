@@ -1,5 +1,5 @@
 {
-  "cash_eur": 445.54803753200986,
+  "cash_eur": 449.85840049025865,
   "start_date": "2026-11-23",
   "last_run_date": "2026-12-23",
   "positions": {
@@ -20,10 +20,10 @@
     "VWCE.DE": {
       "symbol": "VWCE.DE",
       "currency": "EUR",
-      "qty": 21.465824062088046,
+      "qty": 8.322819577853286,
       "entry_price": 164.8340859207071,
       "entry_date": "2026-12-16",
-      "cost_eur": 3539.555820450938,
+      "cost_eur": 1372.3714679737313,
       "stop_price": 0.0,
       "target_price": 0.0,
       "thesis": "Cash parking: spare cash held in the benchmark ETF, managed automatically by the engine.",
@@ -84,6 +84,20 @@
       "target_price": 227.49600219726562,
       "thesis": "Brokers see an AI-agent-driven turnaround in 2027. Jefferies reiterated Buy with a EUR 260 target on 22 Dec, ODDO BHF raised its target to EUR 250 (Outperform) on 19 Dec, and JPMorgan keeps Overweight at EUR 275. The buyback continues (~12.2m shares bought so far). The stock is up ~49% from its July low and bounced from its 11 Dec low. Screen 12-22: close 190.16, +12.4% vs SMA200, RSI 49.5, volatility 28.6%. It beats VWCE.DE on all three windows: ret_20d +2.05 vs +0.97, ret_60d +3.34 vs -1.46, r",
       "last_price": 189.9199981689453,
+      "trail_pct": 0.09,
+      "exit_pending": ""
+    },
+    "RACE.MI": {
+      "symbol": "RACE.MI",
+      "currency": "EUR",
+      "qty": 5.8805019671929255,
+      "entry_price": 382.5,
+      "entry_date": "2026-12-28",
+      "cost_eur": 2250.292002451294,
+      "stop_price": 348.075,
+      "target_price": 459.0,
+      "thesis": "Recovery from a near-2-year low (Dec 2025) to a new 52-week high, supported by the multi-year buyback (third tranche completed, fourth announced; periodic buyback reports through December). Screen 12-24: close 385.35, +15.5% vs SMA200, RSI 60.3, vol 25.6%. It beats VWCE.DE on all three windows: ret_20d +5.37 vs +3.22, ret_60d +11.24 vs +0.73, ret_120d +17.63 vs +2.26. Adds Italy and luxury autos, which the book does not hold. FY results are expected in early February (10 Feb last year), so no ea",
+      "last_price": 382.5,
       "trail_pct": 0.09,
       "exit_pending": ""
     }
