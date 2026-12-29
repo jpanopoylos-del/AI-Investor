@@ -1,15 +1,15 @@
 {
   "as_of": "2026-12-28",
   "start_date": "2026-11-23",
-  "equity_eur": 15049.55,
+  "equity_eur": 15051.03,
   "cash_eur": 449.86,
-  "free_cash_for_new_buys_eur": 1426.73,
+  "free_cash_for_new_buys_eur": 1426.69,
   "parked_eur": 1428.36,
-  "return_pct": 0.33,
+  "return_pct": 0.34,
   "starting_cash_eur": 15000,
   "benchmark": "VWCE.DE",
   "benchmark_return_pct": 4.6,
-  "drawdown_from_peak_pct": 1.8,
+  "drawdown_from_peak_pct": 1.79,
   "buying_halted": false,
   "open_slots": 4,
   "positions": [
@@ -21,7 +21,7 @@
       "entry_price": 667.435,
       "last_close": 682.01,
       "pnl_pct": 2.18,
-      "value_eur": 2358.68,
+      "value_eur": 2359.43,
       "weight_pct": 15.7,
       "stop_price": 634.2693,
       "target_price": 767.5502,
@@ -64,7 +64,7 @@
       "entry_price": 470.72,
       "last_close": 474.83,
       "pnl_pct": 0.87,
-      "value_eur": 2246.53,
+      "value_eur": 2247.24,
       "weight_pct": 14.9,
       "stop_price": 436.8436,
       "target_price": 555.4496,
@@ -113,25 +113,7 @@
       "thesis": "Recovery from a near-2-year low (Dec 2025) to a new 52-week high, supported by the multi-year buyback (third tranche completed, fourth announced; periodic buyback reports through December). Screen 12-24: close 385.35, +15.5% vs SMA200, RSI 60.3, vol 25.6%. It beats VWCE.DE on all three windows: ret_20d +5.37 vs +3.22, ret_60d +11.24 vs +0.73, ret_120d +17.63 vs +2.26. Adds Italy and luxury autos, which the book does not hold. FY results are expected in early February (10 Feb last year), so no ea"
     }
   ],
-  "todays_decisions": [
-    {
-      "run_date": "2026-12-28",
-      "proposal_date": "2026-12-25",
-      "action": "BUY",
-      "symbol": "RACE.MI",
-      "status": "FILLED",
-      "reason": "bought \u20ac2249 at open 382.50, stop -9%, target +20%",
-      "thesis": "Recovery from a near-2-year low (Dec 2025) to a new 52-week high, supported by the multi-year buyback (third tranche completed, fourth announced; periodic buyback reports through December). Screen 12-24: close 385.35, +15.5% vs SMA200, RSI 60.3, vol 25.6%. It beats VWCE.DE on all three windows: ret_"
-    },
-    {
-      "run_date": "2026-12-28",
-      "proposal_date": "2026-12-28",
-      "action": "BUY",
-      "symbol": "RACE.MI",
-      "status": "REJECTED",
-      "reason": "already held",
-      "thesis": "Repeat of the 25 Dec proposal (the engine ignores it if the earlier one fills). Recovery from a near-2-year low (Dec 2025) to a new 52-week high, supported by the multi-year buyback (third tranche completed, fourth announced). Screen 12-25: close 385.35, +15.5% vs SMA200, RSI 60.3, vol 25.6%. It bea"
-    }
-  ],
-  "discovery_notes": []
+  "todays_decisions": [],
+  "discovery_notes": [],
+  "live_update": "2026-12-29 (fills at today's open recorded intraday; closing prices after the nightly run)"
 }
