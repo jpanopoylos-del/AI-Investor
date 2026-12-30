@@ -1,0 +1,6 @@
+{
+  "created_at": "2026-12-30T05:09:46Z",
+  "market_view": "Normal regime (screen 12-29): breadth 56.6% above SMA200, VWCE.DE +5.18% and SXR8.DE +7.0% vs SMA200; VWCE.DE's hurdles are ret_20d +8.13, ret_60d +1.08, ret_120d +4.79, which only high-volatility US AI/software names (PLTR, PANW, SHOP, ANET; CSCO has RSI 76) clear. Thin year-end trading with early closes into New Year, so no reason to force anything. No proposals: free cash incl. VWCE parking is ~EUR 1,431 (9.5% of equity), below a 15% position, and the US (MA, AMGN), France (OR.PA, SAN.PA) and healthcare (AMGN, SAN.PA) limits bind, so every passing name would need a rotation. PLTR (ret_120d +61.6 vs AMGN +31.07 and MA +30.58) clears the 10-point rotation test, but its 45.5% volatility needs a ~0.12-0.13 stop and RSI 68 after +23.8% in 20 days; swapping a steady EUR 2.3k holding with its thesis intact for it is churn, so it stays first on the watchlist for a pullback in January. Holdings: none meets the laggard or thesis-broken rule (MA, the only one held >=10 sessions, is +2.4% since 30 Nov vs VWCE ~+2.6% from its 30 Nov open, gap far below 4 points); all six are above entry and no material news was found. IPO radar: holiday lull, no sizeable US/EU listings before mid-January.",
+  "proposals": [],
+  "watchlist": ["PLTR", "SHOP", "DIS", "AIR.PA", "BELA.AT"]
+}
