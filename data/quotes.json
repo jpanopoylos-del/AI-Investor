@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-30T20:53:19Z",
-  "updated_athens": "2026-12-30 22:53",
+  "updated_at": "2026-12-30T22:12:56Z",
+  "updated_athens": "2026-12-31 00:12",
   "note": "Yahoo prices, usually ~15 min delayed. For display only; the engine trades at the official open/close.",
-  "fx_usd_per_eur": 1.06011,
+  "fx_usd_per_eur": 1.0609,
   "cash_eur": 449.86,
-  "live_equity_eur": 15104.24,
-  "live_return_pct": 0.69,
+  "live_equity_eur": 15095.37,
+  "live_return_pct": 0.64,
   "benchmark": {
     "symbol": "VWCE.DE",
     "price": 173.13999938964844,
@@ -18,17 +18,17 @@
     {
       "symbol": "MA",
       "currency": "USD",
-      "price": 676.99,
-      "time_athens": "2026-12-30 22:50",
+      "price": 676.11,
+      "time_athens": "2026-12-30 22:55",
       "live": true,
       "entry_price": 667.435,
       "entry_date": "2026-11-30",
-      "pnl_pct": 1.43,
-      "value_eur": 2357.56,
+      "pnl_pct": 1.3,
+      "value_eur": 2352.75,
       "stop_price": 635.3574,
       "target_price": 767.5502,
-      "to_stop_pct": -6.15,
-      "to_target_pct": 13.38
+      "to_stop_pct": -6.03,
+      "to_target_pct": 13.52
     },
     {
       "symbol": "VWCE.DE",
@@ -64,17 +64,17 @@
     {
       "symbol": "AMGN",
       "currency": "USD",
-      "price": 473.39,
-      "time_athens": "2026-12-30 22:50",
+      "price": 472.89,
+      "time_athens": "2026-12-30 22:55",
       "live": true,
       "entry_price": 470.72,
       "entry_date": "2026-12-21",
-      "pnl_pct": 0.57,
-      "value_eur": 2255.25,
+      "pnl_pct": 0.46,
+      "value_eur": 2251.2,
       "stop_price": 438.4628,
       "target_price": 555.4496,
-      "to_stop_pct": -7.38,
-      "to_target_pct": 17.33
+      "to_stop_pct": -7.28,
+      "to_target_pct": 17.46
     },
     {
       "symbol": "SAN.PA",
@@ -101,9 +101,9 @@
       "entry_date": "2026-12-23",
       "pnl_pct": 3.12,
       "value_eur": 2297.31,
-      "stop_price": 175.7756,
+      "stop_price": 177.905,
       "target_price": 227.496,
-      "to_stop_pct": -10.09,
+      "to_stop_pct": -9.0,
       "to_target_pct": 16.37
     },
     {
@@ -116,9 +116,9 @@
       "entry_date": "2026-12-28",
       "pnl_pct": 1.57,
       "value_eur": 2284.58,
-      "stop_price": 352.4885,
+      "stop_price": 353.7625,
       "target_price": 459.0,
-      "to_stop_pct": -9.27,
+      "to_stop_pct": -8.94,
       "to_target_pct": 18.15
     }
   ],
