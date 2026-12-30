@@ -1,15 +1,15 @@
 {
   "as_of": "2026-12-29",
   "start_date": "2026-11-23",
-  "equity_eur": 15070.92,
+  "equity_eur": 15076.83,
   "cash_eur": 449.86,
-  "free_cash_for_new_buys_eur": 1430.59,
+  "free_cash_for_new_buys_eur": 1430.41,
   "parked_eur": 1432.86,
-  "return_pct": 0.47,
+  "return_pct": 0.51,
   "starting_cash_eur": 15000,
   "benchmark": "VWCE.DE",
   "benchmark_return_pct": 4.93,
-  "drawdown_from_peak_pct": 1.66,
+  "drawdown_from_peak_pct": 1.62,
   "buying_halted": false,
   "open_slots": 4,
   "positions": [
@@ -21,8 +21,8 @@
       "entry_price": 667.435,
       "last_close": 683.18,
       "pnl_pct": 2.36,
-      "value_eur": 2373.07,
-      "weight_pct": 15.7,
+      "value_eur": 2376.09,
+      "weight_pct": 15.8,
       "stop_price": 635.3574,
       "target_price": 767.5502,
       "thesis": "Q3 beat on 29 Oct (net revenue +14% to USD 9.8bn, adj. EPS 5.31 vs 5.17) and a political overhang eased when a co-author of the Credit Card Competition Act lost his seat (3 Nov). Screen 11-27: close 666.96, 0.85% off its 52w high, +22% vs SMA200, +8.7% vs SMA50, +37% 120d, RSI 63, volatility 28%. Adds US payments/consumer-spending exposure we don't hold; next results expected late January."
@@ -64,7 +64,7 @@
       "entry_price": 470.72,
       "last_close": 476.59,
       "pnl_pct": 1.25,
-      "value_eur": 2264.72,
+      "value_eur": 2267.61,
       "weight_pct": 15.0,
       "stop_price": 438.4628,
       "target_price": 555.4496,
@@ -114,5 +114,6 @@
     }
   ],
   "todays_decisions": [],
-  "discovery_notes": []
+  "discovery_notes": [],
+  "live_update": "2026-12-30 (fills at today's open recorded intraday; closing prices after the nightly run)"
 }
