@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-31T15:26:00Z",
-  "updated_athens": "2026-12-31 17:26",
+  "updated_at": "2026-12-31T21:02:44Z",
+  "updated_athens": "2026-12-31 23:02",
   "note": "Yahoo prices, usually ~15 min delayed. For display only; the engine trades at the official open/close.",
-  "fx_usd_per_eur": 1.05753,
+  "fx_usd_per_eur": 1.05419,
   "cash_eur": 449.86,
-  "live_equity_eur": 15078.53,
-  "live_return_pct": 0.52,
+  "live_equity_eur": 15070.28,
+  "live_return_pct": 0.47,
   "benchmark": {
     "symbol": "VWCE.DE",
     "price": 173.13999938964844,
@@ -18,17 +18,17 @@
     {
       "symbol": "MA",
       "currency": "USD",
-      "price": 668.98,
-      "time_athens": "2026-12-31 17:25",
+      "price": 663.79,
+      "time_athens": "2026-12-31 22:55",
       "live": true,
       "entry_price": 667.435,
       "entry_date": "2026-11-30",
-      "pnl_pct": 0.23,
-      "value_eur": 2335.35,
+      "pnl_pct": -0.55,
+      "value_eur": 2324.58,
       "stop_price": 635.3574,
       "target_price": 767.5502,
-      "to_stop_pct": -5.03,
-      "to_target_pct": 14.73
+      "to_stop_pct": -4.28,
+      "to_target_pct": 15.63
     },
     {
       "symbol": "VWCE.DE",
@@ -64,17 +64,17 @@
     {
       "symbol": "AMGN",
       "currency": "USD",
-      "price": 471.245,
-      "time_athens": "2026-12-31 17:25",
+      "price": 470.28,
+      "time_athens": "2026-12-31 22:55",
       "live": true,
       "entry_price": 470.72,
       "entry_date": "2026-12-21",
-      "pnl_pct": 0.11,
-      "value_eur": 2250.51,
+      "pnl_pct": -0.09,
+      "value_eur": 2253.02,
       "stop_price": 438.4628,
       "target_price": 555.4496,
-      "to_stop_pct": -6.96,
-      "to_target_pct": 17.87
+      "to_stop_pct": -6.77,
+      "to_target_pct": 18.11
     },
     {
       "symbol": "SAN.PA",
