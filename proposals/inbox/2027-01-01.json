@@ -1,0 +1,6 @@
+{
+  "created_at": "2027-01-01T05:09:32Z",
+  "market_view": "New Year's Day: all US and EU exchanges are closed, so anything proposed today would only fill at Monday's (4 Jan) opens, the same as a proposal from Monday's scan, which will have fresher data. Regime normal (screen 12-31): breadth 55.2% above SMA200, VWCE.DE +5.95% and SXR8.DE +7.7% vs SMA200. VWCE.DE hurdles are ret_20d +4.64, ret_60d +1.17, ret_120d +4.21. Wall Street ended 2026 with several down sessions in thin holiday trading. No proposals. Free cash incl. parking is ~EUR 1,438 (9.5%), and the US (MA, AMGN), France (OR.PA, SAN.PA) and healthcare (AMGN, SAN.PA) limits bind, so any buy needs a rotation. PLTR (ret_20d +14.52, ret_60d +9.62, ret_120d +61.9 vs MA +23.41, RSI 67.6, vol 40.1% -> stop 0.12) clears the 10-point rotation test against MA. Re-examine on 4 Jan with live data. MA is the watch point: held 23 sessions, ret_20d -1.28 vs VWCE +4.64, and about -0.6% since entry (31 Dec close 663.6) vs VWCE about +3.2% since its 30 Nov open, a ~3.7-point gap, just under the 4-point laggard trigger. Other holdings: no laggard or thesis-broken signal, all held <10 sessions. IPO radar: holiday lull, nothing sizeable listing on US/EU exchanges before mid-January.",
+  "proposals": [],
+  "watchlist": ["PLTR", "SHOP", "TMO", "DIS", "AIR.PA"]
+}
